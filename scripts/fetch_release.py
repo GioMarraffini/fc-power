@@ -3,7 +3,8 @@
     python scripts/fetch_release.py                 # checkpoints only (107 MB)
     python scripts/fetch_release.py --corpus        # also the corpus (26 GB)
 
-Repository ids can be overridden with FCPOWER_HF_MODELS and FCPOWER_HF_CORPUS.
+The Hugging Face repository ids are read from the environment or from a `.env`
+file at the repository root (FCPOWER_HF_MODELS, FCPOWER_HF_CORPUS; see .env.example).
 """
 import argparse
 import os
@@ -12,8 +13,20 @@ from pathlib import Path
 from huggingface_hub import snapshot_download
 
 REPO = Path(__file__).resolve().parents[1]
-MODELS = os.environ.get("FCPOWER_HF_MODELS", "ANON_ORG/fcpower-encoders")
-CORPUS = os.environ.get("FCPOWER_HF_CORPUS", "ANON_ORG/fcpower-corpus")
+
+
+def _dotenv():
+    f = REPO / ".env"
+    if f.exists():
+        for line in f.read_text().splitlines():
+            if "=" in line and not line.lstrip().startswith("#"):
+                k, v = line.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip().strip('"'))
+
+
+_dotenv()
+MODELS = os.environ["FCPOWER_HF_MODELS"]
+CORPUS = os.environ["FCPOWER_HF_CORPUS"]
 
 
 def main():

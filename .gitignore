@@ -15,3 +15,4 @@ release/corpus/*
 results/grid_gain.json
 results/grid_fp_gain.json
 /_*/
+.env
