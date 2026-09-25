@@ -6,8 +6,8 @@
 The two encoders are committed in this repository, so nothing needs to be downloaded to
 run the tables or the checkpoint check. The pretraining corpus is published on Hugging
 Face after the review period; its repository id and the encoders' mirror are read from
-the environment or from a `.env` file at the repository root (FCPOWER_HF_MODELS,
-FCPOWER_HF_CORPUS; see .env.example).
+the environment or from a `.env` file at the repository root (FCPOWER_HF_MODELS, a
+comma-separated list of model repositories, and FCPOWER_HF_CORPUS; see .env.example).
 """
 import argparse
 import os
@@ -41,12 +41,12 @@ def main():
     models, corpus = os.environ.get("FCPOWER_HF_MODELS"), os.environ.get("FCPOWER_HF_CORPUS")
 
     local = sorted(CHECKPOINTS.glob("*.pth"))
-    if models:
+    for repo_id in filter(None, (models or "").split(",")):
         try:
-            _download(models, "model", CHECKPOINTS, ["*.pth", "*.md"])
-            print("checkpoints <-", models)
+            _download(repo_id.strip(), "model", CHECKPOINTS, ["*.pth"])
+            print("checkpoints <-", repo_id.strip())
         except Exception as e:  # noqa: BLE001
-            print(f"Hugging Face mirror unavailable ({e.__class__.__name__}); using the committed checkpoints")
+            print(f"Hugging Face mirror {repo_id.strip()} unavailable ({e.__class__.__name__}); using the committed checkpoints")
     if not models or not sorted(CHECKPOINTS.glob("*.pth")):
         print("checkpoints: " + ", ".join(p.name for p in local) if local else "no checkpoints found")
 
