@@ -1,5 +1,9 @@
 # Released checkpoints and pretraining corpus
 
+The two encoders are committed in `checkpoints/`. The pretraining corpus (26 GB) is
+published on Hugging Face after the review period; `python scripts/fetch_release.py --corpus`
+downloads it into `corpus/` once its repository id is set (see `.env.example`).
+
 Everything in this directory is large and is not tracked by git.
 `python scripts/check_checkpoints.py` loads every checkpoint below and prints
 its architecture and parameter count.

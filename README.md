@@ -23,8 +23,8 @@ Requires numpy, pandas, scikit-learn and torch. No GPU: every table in this
 repo is CPU-only.
 
 ```bash
-make fetch              # the released checkpoints into release/checkpoints/
-CORPUS=1 make fetch     # also the 26 GB pretraining corpus into release/corpus/
+make check              # load the two released encoders (committed in release/checkpoints/)
+CORPUS=1 make fetch     # the 26 GB pretraining corpus into release/corpus/, once published (see .env.example)
 ```
 
 ## The readout
@@ -166,6 +166,11 @@ of about three standard deviations. So the disagreement between the two criteria
 is real and not sampling noise.
 
 ### Pretraining
+
+The two released encoders are committed in `release/checkpoints/`. The pretraining
+corpus (26 GB, 162 OpenNeuro datasets, parcellated) is published on Hugging Face after
+the review period; until then the pretraining commands below cannot be run, every table,
+figure and probe can.
 
 `scripts/pretrain.py` is the training loop behind the released encoders. It
 reads the corpus in `release/corpus/` through `fcpower/corpus.py`
@@ -340,7 +345,7 @@ scripts/pretrain.py             the pretraining loop
 scripts/build_corpus.py, merge_corpus.py      corpus construction
 scripts/probe_checkpoint.py, select_step.py   checkpoint probing and selection
 scripts/check_checkpoints.py    loads the released checkpoints
-scripts/fetch_release.py        downloads checkpoints and corpus (make fetch)
+scripts/fetch_release.py        downloads the corpus, and a checkpoint mirror if configured (make fetch)
 scripts/reorder_atlas.py        permute parcels between atlas orderings
 configs/                        run configs of the four pretraining runs, subject-set checksums
 figures/                        figure scripts, their data, and the scripts that produce that data

@@ -4,6 +4,9 @@ __pycache__/
 logs/
 release/*
 !release/README.md
+!release/checkpoints/
+release/checkpoints/*
+!release/checkpoints/*.pth
 figures/out/
 figures/cells/
 figures/spectra_dump.npz
