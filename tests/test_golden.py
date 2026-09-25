@@ -159,7 +159,7 @@ def test_nadeau_bengio():
 
 # ---------------------------------------------------------------- released encoders
 
-@pytest.mark.parametrize("ckpt", ["r450_cka1024_step56000.pth", "r450_cka1024_big_step12000.pth"])
+@pytest.mark.parametrize("ckpt", ["fbert_1m.pth", "fbert_8m.pth"])
 def test_encoder_embeddings(ckpt):
     path = REPO / "release" / "checkpoints" / ckpt
     if not path.exists():

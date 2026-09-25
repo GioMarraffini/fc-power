@@ -209,8 +209,8 @@ checkpoint reads a 200-volume window or a whole 4800-volume recording.
 python scripts/check_checkpoints.py      # loads release/checkpoints/*.pth
 ```
 
-prints 0.851M parameters for `r450_cka1024_step56000.pth` (F-BERT-1M) and
-8.070M for `r450_cka1024_big_step12000.pth` (F-BERT-8M). `release/README.md`
+prints 0.851M parameters for `fbert_1m.pth` (F-BERT-1M) and
+8.070M for `fbert_8m.pth` (F-BERT-8M). `release/README.md`
 lists the checkpoints, the corpus files and their shapes.
 
 The corpus is built by `scripts/build_corpus.py` (one shard per task, from a

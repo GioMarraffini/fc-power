@@ -12,8 +12,8 @@ its architecture and parameter count.
 
 | file | model | size | step | config | paper rows |
 |---|---|---|---|---|---|
-| `r450_cka1024_step56000.pth` | F-BERT-1M, 128d 4L 4H ff512, 0.851M parameters | 3.3 MB | 56 000 | `configs/pretrain_1M.json` | F-BERT-1M rows of tab:bench, tab:cohorts, tab:adhd and tab:paired (full scan and 2.4 min); the CKA 1M cells of tab:objbatch and tab:scale |
-| `r450_cka1024_big_step12000.pth` | F-BERT-8M, 384d 8L 8H ff512, 8.070M parameters | 30.8 MB | 12 000 | `configs/pretrain_8M.json` | F-BERT-8M rows of the same tables; the CKA 8M cells of tab:scale |
+| `fbert_1m.pth` | F-BERT-1M, 128d 4L 4H ff512, 0.851M parameters | 3.3 MB | 56 000 | `configs/pretrain_1M.json` | F-BERT-1M rows of tab:bench, tab:cohorts, tab:adhd and tab:paired (full scan and 2.4 min); the CKA 1M cells of tab:objbatch and tab:scale |
+| `fbert_8m.pth` | F-BERT-8M, 384d 8L 8H ff512, 8.070M parameters | 30.8 MB | 12 000 | `configs/pretrain_8M.json` | F-BERT-8M rows of the same tables; the CKA 8M cells of tab:scale |
 
 Each file is a dict with `state_dict` (the `fcpower.encoder.WindowEncoder`
 weights), the run `config`, the training `step` and the training `loss`; no
