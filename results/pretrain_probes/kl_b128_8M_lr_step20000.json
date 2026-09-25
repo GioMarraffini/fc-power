@@ -1,0 +1,1 @@
+{"ckpt": "r450_bs128_big_lr1e4/checkpoint_step20000.pth", "step": 20000, "loss": 0.52350121229887, "n": 955, "n_rois": 450, "dim": 384, "cognition_r": 0.3937411163204848, "std": 0.10070611394136242}

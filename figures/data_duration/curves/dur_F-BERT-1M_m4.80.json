@@ -1,0 +1,1 @@
+{"encoder": "F-BERT-1M", "axis": "duration", "minutes": 4.8, "features": "ckasmall_T400.npz", "n": 955, "r_pool": 0.4447521443075867, "r_fold_mean": 0.43618905133084723, "r_fold_std": 0.09589989744728407, "n_folds": 200}

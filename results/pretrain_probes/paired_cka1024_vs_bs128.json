@@ -1,0 +1,1 @@
+{"a": "r450_cka1024/checkpoint_step32000.pth", "b": "r450_bs128/checkpoint_step246000.pth", "step_a": 32000, "step_b": 246000, "mean_a": 0.5015438514867825, "mean_b": 0.4526054219442132, "delta_b_minus_a": -0.04893842954256925, "p_nb": 0.013583822834401715, "b_wins": 40, "n_folds": 200, "n": 955}

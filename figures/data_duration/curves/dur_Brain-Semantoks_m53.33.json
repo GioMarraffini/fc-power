@@ -1,0 +1,1 @@
+{"encoder": "Brain-Semantoks", "axis": "duration", "minutes": 53.333333333333336, "features": "semantoks_features_T1600.npz", "n": 955, "r_pool": 0.4383878356626199, "r_fold_mean": 0.4381780662024734, "r_fold_std": 0.09622201842822635, "n_folds": 200}

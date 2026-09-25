@@ -1,0 +1,1 @@
+{"ckpt": "r450_cka1024_big/checkpoint_step8000.pth", "step": 8000, "loss": 0.216739718914032, "n": 955, "n_rois": 450, "dim": 384, "cognition_r": 0.5368514934486784, "std": 0.0837391805529821}

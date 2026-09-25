@@ -1,0 +1,31 @@
+% tab:objbatch
+KL & $0.461 \pm 0.091$ & $0.442 \pm 0.088$ & $0.413 \pm 0.095$ \\
+CKA & $0.490 \pm 0.090$ & not run & $0.510 \pm 0.086$ \\
+
+% tab:scale
+CKA & windowed & $0.510 \pm 0.086$ & $0.541 \pm 0.083$ \\
+KL & windowed & $0.461 \pm 0.091$ & $0.486 \pm 0.088$ \\
+CKA & one sequence & $0.488 \pm 0.090$ & $0.502 \pm 0.083$ \\
+KL & one sequence & $0.453 \pm 0.089$ & $0.426 \pm 0.105$ \\
+
+% checkpoints behind the windowed cells
+%   KL  B=128   1M: r450_bs128 step 260000 r=0.4610
+%   KL  B=256   1M: r450_bs256 step 112000 r=0.4425
+%   KL  B=1024  1M: r450_bs1024_lr step 32000 r=0.4127
+%   CKA B=128   1M: r450_cka step 60000 r=0.4896
+%   CKA B=1024  1M: r450_cka1024 step 56000 r=0.5099
+%   KL  B=128   8M: r450_bs128_big_lr1e4 step 280000 r=0.4864
+%   CKA B=1024  8M: r450_cka1024_big step 12000 r=0.5409
+% paired, r450_cka1024/checkpoint_step32000.pth vs r450_bs128/checkpoint_step246000.pth: delta +0.049, p_NB 0.014, ahead in 160 of 200 folds
+% paired, r450_cka1024/checkpoint_step56000.pth vs r450_bs128/checkpoint_step260000.pth: delta +0.050, p_NB 0.012, ahead in 161 of 200 folds
+% augmentation (KL, batch 64): with 0.436 +- 0.093 (step 220000), without 0.433 +- 0.090 (step 220000)
+% paired at a matched step, Schaefer-400 runs, run_aug/checkpoint_step160000.pth vs run_exact/checkpoint_step160000.pth: delta +0.042, p_NB 0.15, ahead in 143 of 200 folds
+% held-out step selection (optimism = selection r - reported r)
+%   r450_aug               naive best 0.431  reported 0.345  optimism +0.032
+%   r450_bs1024            naive best 0.362  reported 0.274  optimism +0.037
+%   r450_bs1024_lr         naive best 0.392  reported 0.308  optimism +0.047
+%   r450_bs128             naive best 0.449  reported 0.355  optimism +0.023
+%   r450_bs256             naive best 0.422  reported 0.333  optimism +0.045
+%   r450_cka               naive best 0.467  reported 0.403  optimism +0.038
+%   r450_cka1024           naive best 0.500  reported 0.425  optimism +0.032
+%   r450_exact             naive best 0.418  reported 0.359  optimism +0.020

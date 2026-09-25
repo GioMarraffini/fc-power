@@ -1,0 +1,19 @@
+{
+ "corpus": "release/corpus",
+ "out": "release/runs/fbert_1m",
+ "teacher": "cka",
+ "augment": false,
+ "steps": 300000,
+ "batch_size": 1024,
+ "lr": 0.00085,
+ "weight_decay": 0.0001,
+ "warmup": 100,
+ "student_temperature": 0.07,
+ "teacher_temperature": 0.2,
+ "embed_dim": 128,
+ "layers": 4,
+ "heads": 4,
+ "ckpt_every": 2000,
+ "seed": 0,
+ "resume": null
+}

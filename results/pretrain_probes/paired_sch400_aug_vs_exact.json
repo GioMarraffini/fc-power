@@ -1,0 +1,1 @@
+{"a": "run_exact/checkpoint_step160000.pth", "b": "run_aug/checkpoint_step160000.pth", "step_a": 160000, "step_b": 160000, "mean_a": 0.37598383676824754, "mean_b": 0.41764446211812684, "delta_b_minus_a": 0.04166062534987922, "p_nb": 0.15489707794873034, "b_wins": 143, "n_folds": 200, "n": 955}

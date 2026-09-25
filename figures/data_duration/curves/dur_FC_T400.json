@@ -1,0 +1,1 @@
+{"encoder": "FC", "axis": "duration", "T": 400, "minutes": 4.8, "n": 955, "r_pool": 0.42050772290735283, "r_fold_mean": 0.4105211631092635, "r_fold_std": 0.10003384919299202, "n_folds": 200}

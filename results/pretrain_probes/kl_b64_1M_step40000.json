@@ -1,0 +1,1 @@
+{"ckpt": "r450_exact/checkpoint_step40000.pth", "step": 40000, "loss": 0.556220390200615, "n": 955, "n_rois": 450, "dim": 128, "cognition_r": 0.4218697531683026, "std": 0.09223668259679138}

@@ -1,0 +1,21 @@
+% tab:screen-short
+$\mathrm{FC}^{\alpha^{*}}$ & $\mathbf{0.628 \pm 0.077}$ \\
+log-Euclidean & $0.586 \pm 0.085^{*}$ \\
+tangent space, harmonic reference & $0.578 \pm 0.083^{*}$ \\
+raw FC & $0.545 \pm 0.083^{*}$ \\
+partial correlation & $0.389 \pm 0.100^{*}$ \\
+
+% FC^0.35 - log_euclidean: delta +0.0419, t 4.37, p_NB 3.1e-05
+% FC^0.35 - tangent_harmonic_ref: delta +0.0502, t 4.91, p_NB 3.6e-06
+% FC^0.35 - pearson_FC: delta +0.0831, t 6.22, p_NB 1.2e-08
+% FC^0.35 - partial_corr: delta +0.2397, t 8.65, p_NB 9.5e-14
+
+% tab:screen
+$\mathrm{FC}^{0.25}$ & $0.622 \pm 0.079$ & Fisher $z$ of the edges & $0.555 \pm 0.082$ \\
+$\mathrm{FC}^{0.5}$ (matrix square root) & $0.619 \pm 0.077$ & degree normalisation & $0.554 \pm 0.084$ \\
+$\mathrm{FC}^{0.75}$ & $0.589 \pm 0.080$ & raw FC ($\alpha{=}1$) & $0.545 \pm 0.083$ \\
+log-Euclidean ($\alpha\to0$) & $0.586 \pm 0.085$ & PCA, $300$ components & $0.539 \pm 0.086$ \\
+tangent, harmonic reference & $0.578 \pm 0.083$ & factor analysis / ICA & $0.510 \pm 0.081$ / $0.503 \pm 0.084$ \\
+tangent, corpus reference & $0.578 \pm 0.086$ & Cholesky / log-Cholesky & $0.503 \pm 0.090$ / $0.502 \pm 0.094$ \\
+Tucker-denoised FC & $0.573 \pm 0.082$ & random projection & $0.504 \pm 0.086$ \\
+tangent, affine-invariant & $0.562 \pm 0.090$ & precision / partial correlation & $0.410 \pm 0.094$ / $0.389 \pm 0.100$ \\

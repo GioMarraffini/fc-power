@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+logs/
+release/*
+!release/README.md
+figures/out/
+figures/cells/
+figures/spectra_dump.npz
+!release/LICENSES.md
+!release/corpus/
+release/corpus/*
+!release/corpus/licenses.json
+!release/corpus/LICENSE_SUMMARY.json
+results/grid_gain.json
+results/grid_fp_gain.json
+/_*/

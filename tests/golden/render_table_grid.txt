@@ -1,0 +1,46 @@
+% ---- F-BERT-1M minus FC
+\min & $100$ & $150$ & $250$ & $350$ & $500$ & $700$ & all \\
+\midrule
+1.2 & \cellcolor{green!39}$+0.17\pm0.44$ & \cellcolor{green!33}$+0.15\pm0.35$ & \cellcolor{green!23}$+0.10\pm0.25$ & \cellcolor{green!27}$+0.12\pm0.23$ & \cellcolor{green!20}$+0.09\pm0.18$ & \cellcolor{green!20}$+0.09\pm0.14$$^{*}$ & \cellcolor{green!19}$+0.09\pm0.11$$^{*}$ \\
+2.4 & \cellcolor{green!45}$+0.21\pm0.39$ & \cellcolor{green!40}$+0.18\pm0.34$ & \cellcolor{green!29}$+0.13\pm0.20$$^{*}$ & \cellcolor{green!34}$+0.15\pm0.20$$^{*}$ & \cellcolor{green!19}$+0.09\pm0.14$$^{*}$ & \cellcolor{green!18}$+0.08\pm0.11$$^{*}$ & \cellcolor{green!12}$+0.06\pm0.09$$^{*}$ \\
+4.8 & \cellcolor{green!45}$+0.22\pm0.37$$^{*}$ & \cellcolor{green!42}$+0.19\pm0.32$$^{*}$ & \cellcolor{green!26}$+0.12\pm0.22$ & \cellcolor{green!19}$+0.09\pm0.17$ & \cellcolor{green!11}$+0.05\pm0.12$ & \cellcolor{green!7}$+0.03\pm0.09$ & \cellcolor{green!5}$+0.03\pm0.08$ \\
+9.6 & \cellcolor{green!45}$+0.22\pm0.38$$^{*}$ & \cellcolor{green!33}$+0.15\pm0.29$ & \cellcolor{green!19}$+0.09\pm0.19$ & \cellcolor{green!12}$+0.06\pm0.16$ & \cellcolor{green!5}$+0.02\pm0.11$ & $+0.00\pm0.08$ & $-0.00\pm0.07$ \\
+19.2 & \cellcolor{green!31}$+0.14\pm0.40$ & \cellcolor{green!19}$+0.09\pm0.25$ & \cellcolor{green!13}$+0.06\pm0.17$ & $+0.02\pm0.14$ & $+0.01\pm0.11$ & $-0.01\pm0.08$ & $-0.02\pm0.06$ \\
+38.4 & \cellcolor{green!23}$+0.11\pm0.42$ & \cellcolor{green!10}$+0.05\pm0.28$ & $+0.02\pm0.16$ & \cellcolor{red!6}$-0.03\pm0.13$ & \cellcolor{red!7}$-0.03\pm0.11$ & \cellcolor{red!11}$-0.05\pm0.07$ & \cellcolor{red!13}$-0.06\pm0.06$ \\
+57.6 & \cellcolor{green!7}$+0.03\pm0.32$ & $+0.01\pm0.24$ & $-0.01\pm0.18$ & $-0.01\pm0.15$ & \cellcolor{red!11}$-0.05\pm0.10$ & \cellcolor{red!12}$-0.06\pm0.08$ & \cellcolor{red!15}$-0.07\pm0.06$ \\
+
+% ---- F-BERT-8M minus FC
+\min & $100$ & $150$ & $250$ & $350$ & $500$ & $700$ & all \\
+\midrule
+1.2 & \cellcolor{green!41}$+0.18\pm0.41$ & \cellcolor{green!26}$+0.12\pm0.36$ & \cellcolor{green!19}$+0.09\pm0.24$ & \cellcolor{green!28}$+0.12\pm0.21$$^{*}$ & \cellcolor{green!21}$+0.10\pm0.17$$^{*}$ & \cellcolor{green!26}$+0.12\pm0.14$$^{*}$ & \cellcolor{green!25}$+0.12\pm0.10$$^{*}$ \\
+2.4 & \cellcolor{green!45}$+0.21\pm0.39$ & \cellcolor{green!34}$+0.15\pm0.33$ & \cellcolor{green!23}$+0.10\pm0.20$ & \cellcolor{green!26}$+0.12\pm0.18$$^{*}$ & \cellcolor{green!13}$+0.06\pm0.14$ & \cellcolor{green!14}$+0.07\pm0.11$$^{*}$ & \cellcolor{green!11}$+0.05\pm0.08$$^{*}$ \\
+4.8 & \cellcolor{green!43}$+0.20\pm0.38$ & \cellcolor{green!39}$+0.18\pm0.30$$^{*}$ & \cellcolor{green!23}$+0.10\pm0.20$ & \cellcolor{green!15}$+0.07\pm0.17$ & \cellcolor{green!8}$+0.04\pm0.13$ & \cellcolor{green!7}$+0.04\pm0.09$ & \cellcolor{green!7}$+0.03\pm0.06$ \\
+9.6 & \cellcolor{green!44}$+0.20\pm0.37$ & \cellcolor{green!30}$+0.13\pm0.29$ & \cellcolor{green!13}$+0.06\pm0.18$ & \cellcolor{green!10}$+0.05\pm0.16$ & $+0.01\pm0.11$ & $+0.00\pm0.08$ & $+0.00\pm0.06$ \\
+19.2 & \cellcolor{green!23}$+0.11\pm0.38$ & \cellcolor{green!24}$+0.11\pm0.24$ & \cellcolor{green!11}$+0.05\pm0.17$ & $+0.02\pm0.14$ & $-0.00\pm0.10$ & $-0.01\pm0.08$ & $-0.01\pm0.06$ \\
+38.4 & \cellcolor{green!23}$+0.10\pm0.39$ & \cellcolor{green!18}$+0.08\pm0.24$ & $+0.02\pm0.16$ & \cellcolor{red!5}$-0.02\pm0.13$ & \cellcolor{red!6}$-0.03\pm0.09$ & \cellcolor{red!8}$-0.04\pm0.07$ & \cellcolor{red!9}$-0.04\pm0.06$ \\
+57.6 & \cellcolor{green!6}$+0.03\pm0.30$ & $+0.01\pm0.25$ & $+0.01\pm0.18$ & $+0.00\pm0.15$ & $-0.02\pm0.10$ & \cellcolor{red!5}$-0.02\pm0.08$ & \cellcolor{red!8}$-0.04\pm0.06$ \\
+
+% significant cells: {'F-BERT-1M': 10, 'F-BERT-8M': 8} of 56 each
+% ---- FP F-BERT-1M minus FC
+\min & $100$ & $150$ & $200$ & $250$ & $300$ & all \\
+\midrule
+0.7 & \cellcolor{red!37}$-0.17\pm0.04$ & \cellcolor{red!35}$-0.16\pm0.03$ & \cellcolor{red!32}$-0.15\pm0.02$ & \cellcolor{red!31}$-0.14\pm0.02$ & \cellcolor{red!32}$-0.15\pm0.01$ & \cellcolor{red!31}$-0.14\pm0.00$ \\
+1.3 & \cellcolor{red!19}$-0.08\pm0.04$ & \cellcolor{red!19}$-0.09\pm0.03$ & \cellcolor{red!20}$-0.09\pm0.01$ & \cellcolor{red!20}$-0.09\pm0.02$ & \cellcolor{red!22}$-0.10\pm0.02$ & \cellcolor{red!22}$-0.10\pm0.00$ \\
+2 & \cellcolor{red!12}$-0.06\pm0.05$ & \cellcolor{red!14}$-0.07\pm0.04$ & \cellcolor{red!16}$-0.07\pm0.02$ & \cellcolor{red!16}$-0.07\pm0.02$ & \cellcolor{red!18}$-0.08\pm0.01$ & \cellcolor{red!19}$-0.09\pm0.00$ \\
+2.7 & \cellcolor{red!12}$-0.06\pm0.04$ & \cellcolor{red!14}$-0.06\pm0.04$ & \cellcolor{red!15}$-0.07\pm0.03$ & \cellcolor{red!16}$-0.07\pm0.02$ & \cellcolor{red!16}$-0.07\pm0.01$ & \cellcolor{red!18}$-0.08\pm0.00$ \\
+4 & \cellcolor{red!16}$-0.07\pm0.04$ & \cellcolor{red!22}$-0.10\pm0.02$ & \cellcolor{red!21}$-0.09\pm0.02$ & \cellcolor{red!21}$-0.10\pm0.02$ & \cellcolor{red!21}$-0.10\pm0.02$ & \cellcolor{red!20}$-0.09\pm0.00$ \\
+6 & $-0.02\pm0.03$ & $-0.02\pm0.02$ & \cellcolor{red!6}$-0.03\pm0.01$ & \cellcolor{red!7}$-0.03\pm0.01$ & -- & \cellcolor{red!6}$-0.03\pm0.00$ \\
+full & \cellcolor{red!13}$-0.06\pm0.03$ & \cellcolor{red!16}$-0.07\pm0.02$ & \cellcolor{red!18}$-0.08\pm0.01$ & \cellcolor{red!18}$-0.08\pm0.01$ & \cellcolor{red!19}$-0.09\pm0.01$ & \cellcolor{red!20}$-0.09\pm0.00$ \\
+
+% ---- FP F-BERT-8M minus FC
+\min & $100$ & $150$ & $200$ & $250$ & $300$ & all \\
+\midrule
+0.7 & \cellcolor{green!17}$+0.08\pm0.04$$^{*}$ & \cellcolor{green!15}$+0.07\pm0.03$$^{*}$ & \cellcolor{green!16}$+0.07\pm0.02$$^{*}$ & \cellcolor{green!14}$+0.06\pm0.02$$^{*}$ & \cellcolor{green!12}$+0.05\pm0.02$$^{*}$ & \cellcolor{green!9}$+0.04\pm0.00$$^{*}$ \\
+1.3 & \cellcolor{green!43}$+0.20\pm0.04$$^{*}$ & \cellcolor{green!41}$+0.18\pm0.02$$^{*}$ & \cellcolor{green!42}$+0.19\pm0.02$$^{*}$ & \cellcolor{green!43}$+0.19\pm0.03$$^{*}$ & \cellcolor{green!41}$+0.19\pm0.01$$^{*}$ & \cellcolor{green!41}$+0.19\pm0.00$$^{*}$ \\
+2 & \cellcolor{green!31}$+0.14\pm0.04$$^{*}$ & \cellcolor{green!31}$+0.14\pm0.03$$^{*}$ & \cellcolor{green!32}$+0.15\pm0.02$$^{*}$ & \cellcolor{green!33}$+0.15\pm0.02$$^{*}$ & \cellcolor{green!32}$+0.15\pm0.02$$^{*}$ & \cellcolor{green!33}$+0.15\pm0.00$$^{*}$ \\
+2.7 & \cellcolor{green!24}$+0.11\pm0.03$$^{*}$ & \cellcolor{green!24}$+0.11\pm0.04$$^{*}$ & \cellcolor{green!23}$+0.11\pm0.02$$^{*}$ & \cellcolor{green!24}$+0.11\pm0.02$$^{*}$ & \cellcolor{green!23}$+0.11\pm0.01$$^{*}$ & \cellcolor{green!25}$+0.11\pm0.00$$^{*}$ \\
+4 & \cellcolor{green!14}$+0.06\pm0.03$$^{*}$ & \cellcolor{green!12}$+0.06\pm0.02$$^{*}$ & \cellcolor{green!15}$+0.07\pm0.02$$^{*}$ & \cellcolor{green!12}$+0.06\pm0.02$$^{*}$ & \cellcolor{green!14}$+0.06\pm0.01$$^{*}$ & \cellcolor{green!13}$+0.06\pm0.00$$^{*}$ \\
+6 & \cellcolor{green!13}$+0.06\pm0.03$$^{*}$ & \cellcolor{green!16}$+0.07\pm0.02$$^{*}$ & \cellcolor{green!16}$+0.07\pm0.01$$^{*}$ & \cellcolor{green!16}$+0.07\pm0.01$$^{*}$ & -- & \cellcolor{green!16}$+0.07\pm0.00$$^{*}$ \\
+full & \cellcolor{green!15}$+0.07\pm0.03$$^{*}$ & \cellcolor{green!18}$+0.08\pm0.02$$^{*}$ & \cellcolor{green!17}$+0.08\pm0.02$$^{*}$ & \cellcolor{green!18}$+0.08\pm0.01$$^{*}$ & \cellcolor{green!17}$+0.08\pm0.01$$^{*}$ & \cellcolor{green!17}$+0.08\pm0.00$$^{*}$ \\
+
+% FP significant: {'F-BERT-1M': 0, 'F-BERT-8M': 41}

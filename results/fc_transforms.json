@@ -1,0 +1,162 @@
+{
+  "pearson_FC": [
+    0.5452,
+    0.0831
+  ],
+  "fisher_z": [
+    0.5552,
+    0.0824
+  ],
+  "covariance_lw": [
+    0.5452,
+    0.0831
+  ],
+  "covariance_sample": [
+    0.5452,
+    0.0831
+  ],
+  "log_euclidean": [
+    0.5864,
+    0.0847
+  ],
+  "cholesky": [
+    0.5034,
+    0.09
+  ],
+  "logchol": [
+    0.5022,
+    0.0935
+  ],
+  "power_0.25": [
+    0.6223,
+    0.0787
+  ],
+  "power_0.5": [
+    0.6192,
+    0.0773
+  ],
+  "power_0.75": [
+    0.5891,
+    0.08
+  ],
+  "inv_sqrt": [
+    0.4967,
+    0.0926
+  ],
+  "sqrt_corr": [
+    0.6192,
+    0.0773
+  ],
+  "precision": [
+    0.4095,
+    0.0941
+  ],
+  "partial_corr": [
+    0.3888,
+    0.0997
+  ],
+  "communicability": [
+    0.3297,
+    0.1002
+  ],
+  "degree_norm": [
+    0.5543,
+    0.0835
+  ],
+  "tangent_AIRM_frechet": [
+    0.5624,
+    0.0896
+  ],
+  "tangent_euclid_ref": [
+    0.5624,
+    0.0896
+  ],
+  "tangent_harmonic_ref": [
+    0.5782,
+    0.0832
+  ],
+  "tangent_corpus_ref": [
+    0.5777,
+    0.0856
+  ],
+  "tangent_OAS_cov": [
+    0.5626,
+    0.089
+  ],
+  "logeuclid_centered": [
+    0.5818,
+    0.0857
+  ],
+  "shrink_to_groupmean_0.2": [
+    0.5508,
+    0.083
+  ],
+  "shrink_to_groupmean_0.5": [
+    0.5528,
+    0.0842
+  ],
+  "fc_tucker": [
+    0.5729,
+    0.0821
+  ],
+  "edge_zscore": [
+    0.5447,
+    0.0853
+  ],
+  "edge_quantile_gauss": [
+    0.5453,
+    0.083
+  ],
+  "zca_whiten_fc": [
+    0.0343,
+    0.0959
+  ],
+  "residualize_groupmean": [
+    0.5516,
+    0.0827
+  ],
+  "pca_fc_300": [
+    0.5393,
+    0.086
+  ],
+  "pca_tangent_300": [
+    0.4981,
+    0.0917
+  ],
+  "ica_fc_100": [
+    0.5026,
+    0.0843
+  ],
+  "factor_analysis_100": [
+    0.5103,
+    0.0806
+  ],
+  "sparsepca_100": [
+    0.0167,
+    0.1051
+  ],
+  "dictlearn_100": [
+    0.4676,
+    0.0843
+  ],
+  "random_proj_gauss_2000": [
+    0.504,
+    0.0858
+  ],
+  "random_proj_sparse_2000": [
+    0.4774,
+    0.0896
+  ],
+  "nmf_100": [
+    0.3525,
+    0.0954
+  ],
+  "remove_top5pc_fc": [
+    0.4798,
+    0.0802
+  ],
+  "diffusion_gradients_grp": [
+    0.4676,
+    0.0882
+  ]
+}

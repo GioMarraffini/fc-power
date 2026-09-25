@@ -1,0 +1,1 @@
+{"encoder": "F-BERT-8M", "axis": "duration", "minutes": 38.4, "features": "ckabig_T3200.npz", "n": 955, "r_pool": 0.4888699692955032, "r_fold_mean": 0.5083529457223428, "r_fold_std": 0.08941927998735402, "n_folds": 200}

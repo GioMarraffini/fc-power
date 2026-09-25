@@ -1,0 +1,1136 @@
+{
+ "ds000030": {
+  "license": "CC0",
+  "recordings": 257,
+  "snapshot": "1.0.0",
+  "name": "UCLA Consortium for Neuropsychiatric Phenomics LA5c Study",
+  "url": "https://openneuro.org/datasets/ds000030"
+ },
+ "ds000107": {
+  "license": "PDDL 1.0",
+  "recordings": 96,
+  "snapshot": "00001",
+  "name": "Word and object processing",
+  "url": "https://openneuro.org/datasets/ds000107"
+ },
+ "ds000113": {
+  "license": "(not stated)",
+  "recordings": 112,
+  "snapshot": "1.3.0",
+  "name": "Forrest Gump",
+  "url": "https://openneuro.org/datasets/ds000113"
+ },
+ "ds000115": {
+  "license": "(not stated)",
+  "recordings": 254,
+  "snapshot": "00001",
+  "name": "Working memory in healthy and schizophrenic individuals",
+  "url": "https://openneuro.org/datasets/ds000115"
+ },
+ "ds000157": {
+  "license": "CC0",
+  "recordings": 30,
+  "snapshot": "1.0.1",
+  "name": "Block design food and nonfood picture viewing task",
+  "url": "https://openneuro.org/datasets/ds000157"
+ },
+ "ds000158": {
+  "license": "PDDL 1.0",
+  "recordings": 1,
+  "snapshot": "1.0.0",
+  "name": "The human Voice Areas: spatial organisation and inter-individual variability in temporal and extra-temporal cortices",
+  "url": "https://openneuro.org/datasets/ds000158"
+ },
+ "ds000171": {
+  "license": "PDDL 1.0",
+  "recordings": 194,
+  "snapshot": "00001",
+  "name": "Neural Processing of Emotional Musical and Nonmusical Stimuli in Depression",
+  "url": "https://openneuro.org/datasets/ds000171"
+ },
+ "ds000208": {
+  "license": "CC0",
+  "recordings": 74,
+  "snapshot": "1.0.1",
+  "name": "Brain connectivity predicts placebo response across chronic pain clinical trials",
+  "url": "https://openneuro.org/datasets/ds000208"
+ },
+ "ds000210": {
+  "license": "PDDL 1.0",
+  "recordings": 31,
+  "snapshot": "00002",
+  "name": "Multi-echo fMRI replication sample of autobiographical memory, prospection and theory of mind reasoning tasks",
+  "url": "https://openneuro.org/datasets/ds000210"
+ },
+ "ds000221": {
+  "license": "CC0",
+  "recordings": 935,
+  "snapshot": "1.0.0",
+  "name": "MPI-Leipzig_Mind-Brain-Body",
+  "url": "https://openneuro.org/datasets/ds000221"
+ },
+ "ds000243": {
+  "license": "CC0",
+  "recordings": 171,
+  "snapshot": "1.0.0",
+  "name": "Washington University 120",
+  "url": "https://openneuro.org/datasets/ds000243"
+ },
+ "ds000245": {
+  "license": "CC0",
+  "recordings": 44,
+  "snapshot": "00001",
+  "name": "ds000245_R1.0.0",
+  "url": "https://openneuro.org/datasets/ds000245"
+ },
+ "ds000258": {
+  "license": "CC0",
+  "recordings": 33,
+  "snapshot": "1.0.1",
+  "name": "Multi-echo Cambridge",
+  "url": "https://openneuro.org/datasets/ds000258"
+ },
+ "ds001110": {
+  "license": "(not stated)",
+  "recordings": 76,
+  "snapshot": "00003",
+  "name": "Sherlock_Merlin",
+  "url": "https://openneuro.org/datasets/ds001110"
+ },
+ "ds001132": {
+  "license": "(not stated)",
+  "recordings": 48,
+  "snapshot": "1.0.0",
+  "name": "Sherlock",
+  "url": "https://openneuro.org/datasets/ds001132"
+ },
+ "ds001145": {
+  "license": "(not stated)",
+  "recordings": 19,
+  "snapshot": "1.0.0",
+  "name": "Twilight Zone Movie Watching Dataset",
+  "url": "https://openneuro.org/datasets/ds001145"
+ },
+ "ds001226": {
+  "license": "CC0",
+  "recordings": 36,
+  "snapshot": "5.0.1",
+  "name": "BTC_preop",
+  "url": "https://openneuro.org/datasets/ds001226"
+ },
+ "ds001242": {
+  "license": "PDDL 1.0",
+  "recordings": 360,
+  "snapshot": "1.0.0",
+  "name": "Examining effects of arousal on responses to salient and non-salient stimuli in younger and older adults",
+  "url": "https://openneuro.org/datasets/ds001242"
+ },
+ "ds001247": {
+  "license": "(not stated)",
+  "recordings": 43,
+  "snapshot": "00001",
+  "name": "sports_betting_study",
+  "url": "https://openneuro.org/datasets/ds001247"
+ },
+ "ds001302": {
+  "license": "PDDL 1.0",
+  "recordings": 184,
+  "snapshot": "1.0.1",
+  "name": "Inverse Base Rate",
+  "url": "https://openneuro.org/datasets/ds001302"
+ },
+ "ds001306": {
+  "license": "CC0",
+  "recordings": 101,
+  "snapshot": "1.0.0",
+  "name": "negative_template",
+  "url": "https://openneuro.org/datasets/ds001306"
+ },
+ "ds001338": {
+  "license": "CC BY-NC 4.0",
+  "recordings": 66,
+  "snapshot": "1.0.0",
+  "name": "ParanoiaStory",
+  "url": "https://openneuro.org/datasets/ds001338"
+ },
+ "ds001357": {
+  "license": "CC0",
+  "recordings": 72,
+  "snapshot": "00001",
+  "name": "NameFacePriming",
+  "url": "https://openneuro.org/datasets/ds001357"
+ },
+ "ds001408": {
+  "license": "CC0",
+  "recordings": 102,
+  "snapshot": "1.0.3",
+  "name": "rsfMRI_single_session_EEG_NF",
+  "url": "https://openneuro.org/datasets/ds001408"
+ },
+ "ds001454": {
+  "license": "CC0",
+  "recordings": 432,
+  "snapshot": "1.3.1",
+  "name": "Human hippocampal replay during rest prioritizes weakly learned information and predicts memory performance",
+  "url": "https://openneuro.org/datasets/ds001454"
+ },
+ "ds001491": {
+  "license": "CC0",
+  "recordings": 95,
+  "snapshot": "1.0.0",
+  "name": "Valence processing differs across stimulus modalities (Multi-echo)",
+  "url": "https://openneuro.org/datasets/ds001491"
+ },
+ "ds001521": {
+  "license": "(not stated)",
+  "recordings": 246,
+  "snapshot": "1.0.2",
+  "name": "Lingering representations of stimuli influence recall organization",
+  "url": "https://openneuro.org/datasets/ds001521"
+ },
+ "ds001545": {
+  "license": "(not stated)",
+  "recordings": 90,
+  "snapshot": "1.1.1",
+  "name": "Learning Naturalistic Temporal Structure in the Posterior Medial Network",
+  "url": "https://openneuro.org/datasets/ds001545"
+ },
+ "ds001576": {
+  "license": "(not stated)",
+  "recordings": 217,
+  "snapshot": "1.0.0",
+  "name": "Refresh my memory: Episodic memory reinstatements intrude on working memory maintenance",
+  "url": "https://openneuro.org/datasets/ds001576"
+ },
+ "ds001607": {
+  "license": "(not stated)",
+  "recordings": 96,
+  "snapshot": "1.0.1",
+  "name": "Reinstated episodic context guides sampling-based decisions for reward",
+  "url": "https://openneuro.org/datasets/ds001607"
+ },
+ "ds001634": {
+  "license": "CC BY 4.0",
+  "recordings": 57,
+  "snapshot": "1.0.1",
+  "name": "Visual working memory: Study one Task fMRI and Behavioural response",
+  "url": "https://openneuro.org/datasets/ds001634"
+ },
+ "ds001715": {
+  "license": "(not stated)",
+  "recordings": 408,
+  "snapshot": "1.0.0",
+  "name": "Dissociable neural mechanisms track evidence accumulation for selection of attention versus action",
+  "url": "https://openneuro.org/datasets/ds001715"
+ },
+ "ds001740": {
+  "license": "(not stated)",
+  "recordings": 100,
+  "snapshot": "2.2.0",
+  "name": "Brain activity during reciprocal social interaction investigated using conversational robots as control condition",
+  "url": "https://openneuro.org/datasets/ds001740"
+ },
+ "ds001745": {
+  "license": "(not stated)",
+  "recordings": 218,
+  "snapshot": "1.1.0",
+  "name": "A neural signature of contextually mediated intentional forgetting",
+  "url": "https://openneuro.org/datasets/ds001745"
+ },
+ "ds001747": {
+  "license": "CC0",
+  "recordings": 58,
+  "snapshot": "1.1.0",
+  "name": "Exploring the Resting State Neural Activity of Monolinguals and Late and Early Bilinguals",
+  "url": "https://openneuro.org/datasets/ds001747"
+ },
+ "ds001762": {
+  "license": "(not stated)",
+  "recordings": 93,
+  "snapshot": "1.0.1",
+  "name": "Dorsal anterior cingulate and ventromedial prefrontal cortex have inverse roles in both foraging and economic choice",
+  "url": "https://openneuro.org/datasets/ds001762"
+ },
+ "ds001775": {
+  "license": "(not stated)",
+  "recordings": 144,
+  "snapshot": "1.0.1",
+  "name": "Neural Differentiation Tracks Improved Recall of Competing Memories Following Interleaved Study and Retrieval Practice",
+  "url": "https://openneuro.org/datasets/ds001775"
+ },
+ "ds001796": {
+  "license": "CC0",
+  "recordings": 39,
+  "snapshot": "1.7.0",
+  "name": "Bilingualism and the brain",
+  "url": "https://openneuro.org/datasets/ds001796"
+ },
+ "ds001838": {
+  "license": "CC0",
+  "recordings": 211,
+  "snapshot": "1.0.1",
+  "name": "Handedness and Symbolic Number Representation",
+  "url": "https://openneuro.org/datasets/ds001838"
+ },
+ "ds001847": {
+  "license": "(not stated)",
+  "recordings": 128,
+  "snapshot": "1.0.1",
+  "name": "A Probability Distribution over Latent Causes, in the Orbitofrontal Cortex",
+  "url": "https://openneuro.org/datasets/ds001847"
+ },
+ "ds001907": {
+  "license": "CC0",
+  "recordings": 18,
+  "snapshot": "3.2.0",
+  "name": "ANT: Healthy aging and Parkinson's disease",
+  "url": "https://openneuro.org/datasets/ds001907"
+ },
+ "ds001927": {
+  "license": "CC0",
+  "recordings": 138,
+  "snapshot": "2.1.0",
+  "name": "The physiological effects of non-invasive brain stimulation fundamentally differ across the human cortex",
+  "url": "https://openneuro.org/datasets/ds001927"
+ },
+ "ds001928": {
+  "license": "CC0",
+  "recordings": 158,
+  "snapshot": "1.1.0",
+  "name": "Functional Connectivity of Music-Induced Analgesia in Fibromyalgia",
+  "url": "https://openneuro.org/datasets/ds001928"
+ },
+ "ds002033": {
+  "license": "CC0",
+  "recordings": 172,
+  "snapshot": "1.0.1",
+  "name": "Investigating the visual number form area: A replication study",
+  "url": "https://openneuro.org/datasets/ds002033"
+ },
+ "ds002116": {
+  "license": "CC0",
+  "recordings": 39,
+  "snapshot": "1.0.0",
+  "name": "Development of Symbolic Number Processing",
+  "url": "https://openneuro.org/datasets/ds002116"
+ },
+ "ds002237": {
+  "license": "CC0",
+  "recordings": 58,
+  "snapshot": "1.1.0",
+  "name": "Briefly cueing memories leads to suppression of their neural representations",
+  "url": "https://openneuro.org/datasets/ds002237"
+ },
+ "ds002294": {
+  "license": "CC0",
+  "recordings": 160,
+  "snapshot": "1.0.1",
+  "name": "trait-role",
+  "url": "https://openneuro.org/datasets/ds002294"
+ },
+ "ds002311": {
+  "license": "CC0",
+  "recordings": 90,
+  "snapshot": "1.1.0",
+  "name": "Multiple-object tracking as atool for parametrically modulating memory reactivation",
+  "url": "https://openneuro.org/datasets/ds002311"
+ },
+ "ds002338": {
+  "license": "CC0",
+  "recordings": 80,
+  "snapshot": "2.0.2",
+  "name": "A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP2",
+  "url": "https://openneuro.org/datasets/ds002338"
+ },
+ "ds002345": {
+  "license": "CC0",
+  "recordings": 209,
+  "snapshot": "1.1.4",
+  "name": "Narratives",
+  "url": "https://openneuro.org/datasets/ds002345"
+ },
+ "ds002543": {
+  "license": "CC0",
+  "recordings": 331,
+  "snapshot": "1.0.1",
+  "name": "Learning, Inhibitory Control, and Perception",
+  "url": "https://openneuro.org/datasets/ds002543"
+ },
+ "ds002596": {
+  "license": "CC0",
+  "recordings": 227,
+  "snapshot": "1.0.1",
+  "name": "Cognitive control of sensory pain encoding in the pregenual anterior cingulate cortex. d1 - decoder construction in day 1, d2 - adaptive control in day 2.",
+  "url": "https://openneuro.org/datasets/ds002596"
+ },
+ "ds002609": {
+  "license": "CC0",
+  "recordings": 49,
+  "snapshot": "1.0.3",
+  "name": "RPN-signature_Study2",
+  "url": "https://openneuro.org/datasets/ds002609"
+ },
+ "ds002620": {
+  "license": "CC0",
+  "recordings": 320,
+  "snapshot": "1.0.0",
+  "name": "Emotion regulation in the Ageing Brain, University of Reading, BBSRC",
+  "url": "https://openneuro.org/datasets/ds002620"
+ },
+ "ds002634": {
+  "license": "CC0",
+  "recordings": 40,
+  "snapshot": "3.0.0",
+  "name": "Project_larynx",
+  "url": "https://openneuro.org/datasets/ds002634"
+ },
+ "ds002643": {
+  "license": "CC0",
+  "recordings": 58,
+  "snapshot": "1.1.0",
+  "name": "Can we have a second helping? A replication study on the neurobiological mechanisms underlying self-control",
+  "url": "https://openneuro.org/datasets/ds002643"
+ },
+ "ds002655": {
+  "license": "CC0",
+  "recordings": 105,
+  "snapshot": "1.0.1",
+  "name": "The medial temporal lobe supports mnemonic discrimination for event duration",
+  "url": "https://openneuro.org/datasets/ds002655"
+ },
+ "ds002734": {
+  "license": "CC0",
+  "recordings": 44,
+  "snapshot": "1.0.2",
+  "name": "Evidence Accumulation in Value-Based decisions",
+  "url": "https://openneuro.org/datasets/ds002734"
+ },
+ "ds002748": {
+  "license": "CC0",
+  "recordings": 71,
+  "snapshot": "1.0.5",
+  "name": "Resting state with closed eyes for patients with depression and healthy participants",
+  "url": "https://openneuro.org/datasets/ds002748"
+ },
+ "ds002785": {
+  "license": "CC0",
+  "recordings": 203,
+  "snapshot": "2.0.0",
+  "name": "AOMIC-PIOP1",
+  "url": "https://openneuro.org/datasets/ds002785"
+ },
+ "ds002790": {
+  "license": "CC0",
+  "recordings": 222,
+  "snapshot": "2.0.0",
+  "name": "AOMIC-PIOP2",
+  "url": "https://openneuro.org/datasets/ds002790"
+ },
+ "ds002799": {
+  "license": "CC0",
+  "recordings": 218,
+  "snapshot": "1.0.4",
+  "name": "Human es-fMRI Resource: Concurrent deep-brain stimulation and whole-brain functional MRI",
+  "url": "https://openneuro.org/datasets/ds002799"
+ },
+ "ds002814": {
+  "license": "CC0",
+  "recordings": 160,
+  "snapshot": "1.3.0",
+  "name": "A Multimodal Neuroimaging Dataset to Study Spatiotemporal Dynamics of Visual Processing in Humans",
+  "url": "https://openneuro.org/datasets/ds002814"
+ },
+ "ds002837": {
+  "license": "CC0",
+  "recordings": 210,
+  "snapshot": "2.0.0",
+  "name": "Naturalistic Neuroimaging Database",
+  "url": "https://openneuro.org/datasets/ds002837"
+ },
+ "ds002843": {
+  "license": "CC0",
+  "recordings": 285,
+  "snapshot": "1.0.1",
+  "name": "Cognitive Training",
+  "url": "https://openneuro.org/datasets/ds002843"
+ },
+ "ds002872": {
+  "license": "CC0",
+  "recordings": 39,
+  "snapshot": "1.3.0",
+  "name": "Aging",
+  "url": "https://openneuro.org/datasets/ds002872"
+ },
+ "ds002878": {
+  "license": "CC0",
+  "recordings": 35,
+  "snapshot": "2.0.0",
+  "name": "Creative desicion making in soccer",
+  "url": "https://openneuro.org/datasets/ds002878"
+ },
+ "ds002896": {
+  "license": "CC0",
+  "recordings": 37,
+  "snapshot": "1.0.0",
+  "name": "Resting State fMRI study of non bothersome tinnitus",
+  "url": "https://openneuro.org/datasets/ds002896"
+ },
+ "ds003017": {
+  "license": "CC0",
+  "recordings": 125,
+  "snapshot": "1.0.3",
+  "name": "An fMRI dataset in response to \"The Grand Budapest Hotel\", a socially-rich, naturalistic movie",
+  "url": "https://openneuro.org/datasets/ds003017"
+ },
+ "ds003037": {
+  "license": "CC0",
+  "recordings": 83,
+  "snapshot": "2.1.0",
+  "name": "SUDMEX_TMS",
+  "url": "https://openneuro.org/datasets/ds003037"
+ },
+ "ds003085": {
+  "license": "CC0",
+  "recordings": 39,
+  "snapshot": "1.0.0",
+  "name": "Temporal Dynamics of Emotional Music",
+  "url": "https://openneuro.org/datasets/ds003085"
+ },
+ "ds003089": {
+  "license": "CC0",
+  "recordings": 40,
+  "snapshot": "1.0.1",
+  "name": "Somatosensory phase-encoded bilateral full-body light touch stimulation",
+  "url": "https://openneuro.org/datasets/ds003089"
+ },
+ "ds003095": {
+  "license": "CC0",
+  "recordings": 152,
+  "snapshot": "1.0.0",
+  "name": "Polarization Dataset",
+  "url": "https://openneuro.org/datasets/ds003095"
+ },
+ "ds003097": {
+  "license": "CC0",
+  "recordings": 843,
+  "snapshot": "1.2.1",
+  "name": "AOMIC-ID1000",
+  "url": "https://openneuro.org/datasets/ds003097"
+ },
+ "ds003146": {
+  "license": "CC0",
+  "recordings": 33,
+  "snapshot": "1.0.2",
+  "name": "vocal task",
+  "url": "https://openneuro.org/datasets/ds003146"
+ },
+ "ds003148": {
+  "license": "CC0",
+  "recordings": 692,
+  "snapshot": "1.0.1",
+  "name": "Neuroimaging evidence for network sampling theory of human intelligence",
+  "url": "https://openneuro.org/datasets/ds003148"
+ },
+ "ds003176": {
+  "license": "CC0",
+  "recordings": 34,
+  "snapshot": "2.0.1",
+  "name": "Neurophysiological indicators of internal attention: An fMRI\u2013eye-tracking coregistration study",
+  "url": "https://openneuro.org/datasets/ds003176"
+ },
+ "ds003233": {
+  "license": "CC0",
+  "recordings": 564,
+  "snapshot": "1.2.1",
+  "name": "Think Like an Expert",
+  "url": "https://openneuro.org/datasets/ds003233"
+ },
+ "ds003345": {
+  "license": "CC0",
+  "recordings": 223,
+  "snapshot": "1.0.2",
+  "name": "PenaltyKik.02",
+  "url": "https://openneuro.org/datasets/ds003345"
+ },
+ "ds003346": {
+  "license": "CC0",
+  "recordings": 123,
+  "snapshot": "1.1.3",
+  "name": "SUDMEX_CONN: The Mexican dataset of cocaine use disorder patients.",
+  "url": "https://openneuro.org/datasets/ds003346"
+ },
+ "ds003404": {
+  "license": "CC0",
+  "recordings": 99,
+  "snapshot": "1.0.8",
+  "name": "Brain Network Mechanisms of Visual Shape Completion",
+  "url": "https://openneuro.org/datasets/ds003404"
+ },
+ "ds003433": {
+  "license": "CC0",
+  "recordings": 35,
+  "snapshot": "1.0.1",
+  "name": "newbi4fmri2020 Localizer",
+  "url": "https://openneuro.org/datasets/ds003433"
+ },
+ "ds003434": {
+  "license": "CC0",
+  "recordings": 112,
+  "snapshot": "1.0.1",
+  "name": "newbi4fmri2020 Main Experiment",
+  "url": "https://openneuro.org/datasets/ds003434"
+ },
+ "ds003469": {
+  "license": "CC0",
+  "recordings": 72,
+  "snapshot": "1.0.0",
+  "name": "Speech disfluencies: Neurophysiological aspect in normal population",
+  "url": "https://openneuro.org/datasets/ds003469"
+ },
+ "ds003470": {
+  "license": "CC0",
+  "recordings": 120,
+  "snapshot": "2.0.0",
+  "name": "Target processing in overt serial visual search involves the dorsal attention network: A fixation-based event-related fMRI study.",
+  "url": "https://openneuro.org/datasets/ds003470"
+ },
+ "ds003481": {
+  "license": "CC0",
+  "recordings": 104,
+  "snapshot": "1.0.4",
+  "name": "Pragmatic Language",
+  "url": "https://openneuro.org/datasets/ds003481"
+ },
+ "ds003574": {
+  "license": "CC0",
+  "recordings": 18,
+  "snapshot": "1.0.2",
+  "name": "Reward biases spontaneous neural reactivation during sleep",
+  "url": "https://openneuro.org/datasets/ds003574"
+ },
+ "ds003592": {
+  "license": "CC0",
+  "recordings": 602,
+  "snapshot": "1.0.13",
+  "name": "Neurocognitive aging data release with behavioral, structural, and multi-echo functional MRI measures",
+  "url": "https://openneuro.org/datasets/ds003592"
+ },
+ "ds003604": {
+  "license": "CC0",
+  "recordings": 3493,
+  "snapshot": "1.0.7",
+  "name": "A longitudinal neuroimaging dataset on language processing in children ages 5, 7, and 9 years old",
+  "url": "https://openneuro.org/datasets/ds003604"
+ },
+ "ds003669": {
+  "license": "CC0",
+  "recordings": 230,
+  "snapshot": "1.0.0",
+  "name": "Confidence in Detection and Discrimination",
+  "url": "https://openneuro.org/datasets/ds003669"
+ },
+ "ds003764": {
+  "license": "CC0",
+  "recordings": 48,
+  "snapshot": "1.0.5",
+  "name": "Functional magnetic resonance imaging data for the neural dynamics underlying the acquisition of distinct auditory categories",
+  "url": "https://openneuro.org/datasets/ds003764"
+ },
+ "ds003831": {
+  "license": "CC0",
+  "recordings": 70,
+  "snapshot": "1.0.0",
+  "name": "Cognitive Control Theoretic Mechanisms of Real-time fMRI-Guided Neuromodulation (CTM)",
+  "url": "https://openneuro.org/datasets/ds003831"
+ },
+ "ds003836": {
+  "license": "CC0",
+  "recordings": 169,
+  "snapshot": "1.0.0",
+  "name": "Learning the statistics of pain",
+  "url": "https://openneuro.org/datasets/ds003836"
+ },
+ "ds003849": {
+  "license": "CC0",
+  "recordings": 90,
+  "snapshot": "1.0.1",
+  "name": "Individual differences in frontoparietal plasticity in humans",
+  "url": "https://openneuro.org/datasets/ds003849"
+ },
+ "ds003851": {
+  "license": "CC0",
+  "recordings": 156,
+  "snapshot": "1.0.1",
+  "name": "Category-biased neural representations form spontaneously during learning that emphasizes memory for specific instances",
+  "url": "https://openneuro.org/datasets/ds003851"
+ },
+ "ds003871": {
+  "license": "CC0",
+  "recordings": 62,
+  "snapshot": "1.1.0",
+  "name": "Resting-state for 34 younger and 28 older adults",
+  "url": "https://openneuro.org/datasets/ds003871"
+ },
+ "ds004009": {
+  "license": "CC0",
+  "recordings": 169,
+  "snapshot": "1.0.0",
+  "name": "Abstract-Category-Signal",
+  "url": "https://openneuro.org/datasets/ds004009"
+ },
+ "ds004021": {
+  "license": "CC0",
+  "recordings": 192,
+  "snapshot": "1.0.1",
+  "name": "Visuomotor Rotation Adaptation Experiment",
+  "url": "https://openneuro.org/datasets/ds004021"
+ },
+ "ds004081": {
+  "license": "CC0",
+  "recordings": 169,
+  "snapshot": "1.0.0",
+  "name": "Confidence in Equal and Unequal Variance Settings",
+  "url": "https://openneuro.org/datasets/ds004081"
+ },
+ "ds004086": {
+  "license": "CC0",
+  "recordings": 232,
+  "snapshot": "1.2.0",
+  "name": "Triple Dissociation Revisited",
+  "url": "https://openneuro.org/datasets/ds004086"
+ },
+ "ds004134": {
+  "license": "CC0",
+  "recordings": 36,
+  "snapshot": "1.0.1",
+  "name": "Experience Sampling in Resting State",
+  "url": "https://openneuro.org/datasets/ds004134"
+ },
+ "ds004144": {
+  "license": "CC0",
+  "recordings": 66,
+  "snapshot": "1.0.2",
+  "name": "A behavioral, clinical and brain imaging dataset with focus on emotion regulation of females with fibromyalgia",
+  "url": "https://openneuro.org/datasets/ds004144"
+ },
+ "ds004158": {
+  "license": "CC0",
+  "recordings": 40,
+  "snapshot": "2.0.9",
+  "name": "rest_eye",
+  "url": "https://openneuro.org/datasets/ds004158"
+ },
+ "ds004228": {
+  "license": "CC0",
+  "recordings": 70,
+  "snapshot": "1.0.1",
+  "name": "Early stressful experiences are associated with reduced neural responses to naturalistic emotional and social content in children",
+  "url": "https://openneuro.org/datasets/ds004228"
+ },
+ "ds004259": {
+  "license": "CC0",
+  "recordings": 384,
+  "snapshot": "1.0.0",
+  "name": "Individual risk attitudes arise from noise in neurocognitive magnitude representations.",
+  "url": "https://openneuro.org/datasets/ds004259"
+ },
+ "ds004274": {
+  "license": "CC0",
+  "recordings": 65,
+  "snapshot": "1.0.0",
+  "name": "A Chemical Signal in Human Emotional Tears Blocks Aggression in Men",
+  "url": "https://openneuro.org/datasets/ds004274"
+ },
+ "ds004359": {
+  "license": "CC0",
+  "recordings": 32,
+  "snapshot": "1.0.0",
+  "name": "SixthSense",
+  "url": "https://openneuro.org/datasets/ds004359"
+ },
+ "ds004393": {
+  "license": "CC0",
+  "recordings": 12,
+  "snapshot": "1.0.4",
+  "name": "Fear in the mind's eye: the neural correlates of differential fear acquisision to imagined conditioned stimuli",
+  "url": "https://openneuro.org/datasets/ds004393"
+ },
+ "ds004407": {
+  "license": "CC0",
+  "recordings": 364,
+  "snapshot": "1.0.1",
+  "name": "Mental Imagery-based Fear Extinction",
+  "url": "https://openneuro.org/datasets/ds004407"
+ },
+ "ds004455": {
+  "license": "CC0",
+  "recordings": 282,
+  "snapshot": "1.1.0",
+  "name": "magic_carpet",
+  "url": "https://openneuro.org/datasets/ds004455"
+ },
+ "ds004469": {
+  "license": "CC0",
+  "recordings": 62,
+  "snapshot": "1.1.4",
+  "name": "Temporal Lobe Epilepsy - UNAM",
+  "url": "https://openneuro.org/datasets/ds004469"
+ },
+ "ds004489": {
+  "license": "CC0",
+  "recordings": 204,
+  "snapshot": "1.0.1",
+  "name": "Raw data for Engaging in word recognition elicits highly specific modulations in visual cortex",
+  "url": "https://openneuro.org/datasets/ds004489"
+ },
+ "ds004553": {
+  "license": "CC0",
+  "recordings": 19,
+  "snapshot": "1.0.1",
+  "name": "Learning rules of engagement for social exchange within and between groups",
+  "url": "https://openneuro.org/datasets/ds004553"
+ },
+ "ds004556": {
+  "license": "CC0",
+  "recordings": 53,
+  "snapshot": "1.0.1",
+  "name": "The role of superstition of cognitive control during neurofeedback training - part 1",
+  "url": "https://openneuro.org/datasets/ds004556"
+ },
+ "ds004627": {
+  "license": "CC0",
+  "recordings": 298,
+  "snapshot": "1.1.1",
+  "name": "Characterization and Treatment of Adolescent Depression (CAT-D)",
+  "url": "https://openneuro.org/datasets/ds004627"
+ },
+ "ds004648": {
+  "license": "CC0",
+  "recordings": 88,
+  "snapshot": "1.0.0",
+  "name": "Sympathovagal quotient and functional connectivity of control networks are related to gut Ruminococcaceae abundance in healthy men",
+  "url": "https://openneuro.org/datasets/ds004648"
+ },
+ "ds004711": {
+  "license": "CC0",
+  "recordings": 525,
+  "snapshot": "1.0.0",
+  "name": "AgeRisk",
+  "url": "https://openneuro.org/datasets/ds004711"
+ },
+ "ds004718": {
+  "license": "CC0",
+  "recordings": 50,
+  "snapshot": "1.1.2",
+  "name": "Le Petit Prince Hong Kong: Naturalistic fMRI and EEG dataset from older Cantonese speakers",
+  "url": "https://openneuro.org/datasets/ds004718"
+ },
+ "ds004725": {
+  "license": "CC0",
+  "recordings": 87,
+  "snapshot": "1.0.2",
+  "name": "Single Dose Intranasal Oxytocin Administration: Data from Healthy Younger and Older Adults",
+  "url": "https://openneuro.org/datasets/ds004725"
+ },
+ "ds004743": {
+  "license": "CC0",
+  "recordings": 95,
+  "snapshot": "1.0.0",
+  "name": "AudioTact_YA",
+  "url": "https://openneuro.org/datasets/ds004743"
+ },
+ "ds004765": {
+  "license": "CC0",
+  "recordings": 71,
+  "snapshot": "1.0.0",
+  "name": "language fMRI",
+  "url": "https://openneuro.org/datasets/ds004765"
+ },
+ "ds004791": {
+  "license": "CC0",
+  "recordings": 396,
+  "snapshot": "1.0.0",
+  "name": "Kwok et al., 2023, Human Brain Mapping",
+  "url": "https://openneuro.org/datasets/ds004791"
+ },
+ "ds004808": {
+  "license": "CC0",
+  "recordings": 96,
+  "snapshot": "1.0.0",
+  "name": "Brainstem fMRI signaling of surprise across different types of deviant stimuli",
+  "url": "https://openneuro.org/datasets/ds004808"
+ },
+ "ds004848": {
+  "license": "CC0",
+  "recordings": 145,
+  "snapshot": "1.0.1",
+  "name": "Game of Thrones - A naturalistic viewing dataset",
+  "url": "https://openneuro.org/datasets/ds004848"
+ },
+ "ds004894": {
+  "license": "CC0",
+  "recordings": 98,
+  "snapshot": "1.0.0",
+  "name": "Heart rate and insula activity increase in response to music in individuals with high interoceptive sensitivity",
+  "url": "https://openneuro.org/datasets/ds004894"
+ },
+ "ds004934": {
+  "license": "CC0",
+  "recordings": 378,
+  "snapshot": "1.0.0",
+  "name": "fMRI dataset: Violations of psychological and physical expectations in human adult brains",
+  "url": "https://openneuro.org/datasets/ds004934"
+ },
+ "ds004957": {
+  "license": "CC0",
+  "recordings": 36,
+  "snapshot": "1.0.2",
+  "name": "A comparison of denoising approaches for spoken word production related artefacts in continuous multiband fMRI data",
+  "url": "https://openneuro.org/datasets/ds004957"
+ },
+ "ds004965": {
+  "license": "CC0",
+  "recordings": 118,
+  "snapshot": "1.0.1",
+  "name": "Truecrime",
+  "url": "https://openneuro.org/datasets/ds004965"
+ },
+ "ds005073": {
+  "license": "CC0",
+  "recordings": 154,
+  "snapshot": "1.0.0",
+  "name": "The Neural Basis of Visual Shape Completion in Schizophrenia and Bipolar Disorder",
+  "url": "https://openneuro.org/datasets/ds005073"
+ },
+ "ds005128": {
+  "license": "CC0",
+  "recordings": 80,
+  "snapshot": "1.0.0",
+  "name": "Deception Signaling Task",
+  "url": "https://openneuro.org/datasets/ds005128"
+ },
+ "ds005139": {
+  "license": "CC0",
+  "recordings": 156,
+  "snapshot": "1.0.7",
+  "name": "SCNU-Mandarin-Cantonese-dataset",
+  "url": "https://openneuro.org/datasets/ds005139"
+ },
+ "ds005166": {
+  "license": "CC0",
+  "recordings": 4,
+  "snapshot": "1.0.1",
+  "name": "A framework for leveraging technology to probe mechanism: A proof of concept study of inhibitory control",
+  "url": "https://openneuro.org/datasets/ds005166"
+ },
+ "ds005203": {
+  "license": "CC0",
+  "recordings": 80,
+  "snapshot": "1.0.0",
+  "name": "Arrows and Gaze.",
+  "url": "https://openneuro.org/datasets/ds005203"
+ },
+ "ds005215": {
+  "license": "CC0",
+  "recordings": 64,
+  "snapshot": "1.0.4",
+  "name": "Hippocampal Systems for Event Encoding and Sequencing during Ongoing Narrative Comprehension",
+  "url": "https://openneuro.org/datasets/ds005215"
+ },
+ "ds005270": {
+  "license": "CC0",
+  "recordings": 156,
+  "snapshot": "1.0.0",
+  "name": "BOLD variability during cognitive control for an adult lifespan sample",
+  "url": "https://openneuro.org/datasets/ds005270"
+ },
+ "ds005304": {
+  "license": "CC0",
+  "recordings": 35,
+  "snapshot": "1.0.3",
+  "name": "Neural Bases of Psychological Reactance: An fMRI Study on Dogmatic and Suggestive Health Communication",
+  "url": "https://openneuro.org/datasets/ds005304"
+ },
+ "ds005329": {
+  "license": "CC0",
+  "recordings": 100,
+  "snapshot": "2.0.0",
+  "name": "Are the ventral anterior temporal lobes involved in accessing conceptual knowledge during spoken word production? fMRI evidence from auditory naming",
+  "url": "https://openneuro.org/datasets/ds005329"
+ },
+ "ds005339": {
+  "license": "CC0",
+  "recordings": 437,
+  "snapshot": "1.0.0",
+  "name": "Yale_reading_dataset",
+  "url": "https://openneuro.org/datasets/ds005339"
+ },
+ "ds005357": {
+  "license": "CC0",
+  "recordings": 45,
+  "snapshot": "1.0.1",
+  "name": "Neurogame Project",
+  "url": "https://openneuro.org/datasets/ds005357"
+ },
+ "ds005375": {
+  "license": "CC0",
+  "recordings": 174,
+  "snapshot": "1.0.0",
+  "name": "POLEX",
+  "url": "https://openneuro.org/datasets/ds005375"
+ },
+ "ds005492": {
+  "license": "CC0",
+  "recordings": 35,
+  "snapshot": "1.0.1",
+  "name": "Neurowater Project",
+  "url": "https://openneuro.org/datasets/ds005492"
+ },
+ "ds005518": {
+  "license": "CC0",
+  "recordings": 50,
+  "snapshot": "1.0.1",
+  "name": "Deciphering the neural responses to a naturalistic persuasive message",
+  "url": "https://openneuro.org/datasets/ds005518"
+ },
+ "ds005573": {
+  "license": "CC0",
+  "recordings": 24,
+  "snapshot": "1.0.0",
+  "name": "A comparison of resting state functional magnetic resonance imaging to invasive electrocortical stimulation for sensorimotor mapping in pediatric patients",
+  "url": "https://openneuro.org/datasets/ds005573"
+ },
+ "ds005588": {
+  "license": "CC0",
+  "recordings": 80,
+  "snapshot": "1.0.1",
+  "name": "SoDec - Responsibility fMRI experiment dataset",
+  "url": "https://openneuro.org/datasets/ds005588"
+ },
+ "ds005596": {
+  "license": "CC0",
+  "recordings": 17,
+  "snapshot": "1.1.1",
+  "name": "A naturalistic fMRI dataset in response to puclic speaking",
+  "url": "https://openneuro.org/datasets/ds005596"
+ },
+ "ds005598": {
+  "license": "CC0",
+  "recordings": 285,
+  "snapshot": "1.0.3",
+  "name": "Visuomotor Rotation Learning and Reward-based motor learning",
+  "url": "https://openneuro.org/datasets/ds005598"
+ },
+ "ds005752": {
+  "license": "CC0",
+  "recordings": 105,
+  "snapshot": "2.1.0",
+  "name": "The NIMH Healthy Research Volunteer Dataset",
+  "url": "https://openneuro.org/datasets/ds005752"
+ },
+ "ds005754": {
+  "license": "CC0",
+  "recordings": 1,
+  "snapshot": "1.1.1",
+  "name": "Multivariate Assessment of Inhibitory Control in Youth: Links with Psychopathology and Brain Function Dataset",
+  "url": "https://openneuro.org/datasets/ds005754"
+ },
+ "ds005783": {
+  "license": "CC0",
+  "recordings": 139,
+  "snapshot": "1.0.1",
+  "name": "Representation of navigational affordances and ego-motion in the occipital place area - dataset",
+  "url": "https://openneuro.org/datasets/ds005783"
+ },
+ "ds005850": {
+  "license": "CC0",
+  "recordings": 204,
+  "snapshot": "1.0.0",
+  "name": "Spoken narrative comprehension in Chinese",
+  "url": "https://openneuro.org/datasets/ds005850"
+ },
+ "ds006010": {
+  "license": "CC0",
+  "recordings": 100,
+  "snapshot": "1.0.1",
+  "name": "A geometric shape regularity effect in the human brain: fMRI dataset",
+  "url": "https://openneuro.org/datasets/ds006010"
+ },
+ "ds006021": {
+  "license": "CC0",
+  "recordings": 187,
+  "snapshot": "1.0.1",
+  "name": "Learning to read in different writing systems",
+  "url": "https://openneuro.org/datasets/ds006021"
+ },
+ "ds006045": {
+  "license": "CC0",
+  "recordings": 145,
+  "snapshot": "1.0.0",
+  "name": "Brain Functional Connectivity and Anatomical Features as Predictors of Cognitive Behavioral Therapy Outcome for Anxiety in Youths",
+  "url": "https://openneuro.org/datasets/ds006045"
+ },
+ "ds006179": {
+  "license": "CC0",
+  "recordings": 183,
+  "snapshot": "1.0.1",
+  "name": "An Efficient Multifunction fMRI Localizer for High-Level Visual, Auditory, and Cognitive Regions in Humans",
+  "url": "https://openneuro.org/datasets/ds006179"
+ },
+ "ds006564": {
+  "license": "CC0",
+  "recordings": 257,
+  "snapshot": "1.0.1",
+  "name": "Naturalistic fMRI Dataset (film with controlled musical information)",
+  "url": "https://openneuro.org/datasets/ds006564"
+ },
+ "ds006566": {
+  "license": "CC0",
+  "recordings": 200,
+  "snapshot": "1.0.2",
+  "name": "RSfMRI_Manipulation",
+  "url": "https://openneuro.org/datasets/ds006566"
+ },
+ "ds006577": {
+  "license": "CC0",
+  "recordings": 326,
+  "snapshot": "1.0.0",
+  "name": "NIMH Gamified Attention Bias Modification Training to Augment CBT for Youth Anxiety Disorders",
+  "url": "https://openneuro.org/datasets/ds006577"
+ },
+ "ds006583": {
+  "license": "CC0",
+  "recordings": 129,
+  "snapshot": "1.0.0",
+  "name": "Using Music to Measure Affective Transitions",
+  "url": "https://openneuro.org/datasets/ds006583"
+ },
+ "ds006601": {
+  "license": "CC0",
+  "recordings": 29,
+  "snapshot": "1.0.0",
+  "name": "The neural basis of attentional deployment for emotion regulation in affective forecasting of medical outcome trade-offs",
+  "url": "https://openneuro.org/datasets/ds006601"
+ },
+ "ds006628": {
+  "license": "CC0",
+  "recordings": 368,
+  "snapshot": "1.0.1",
+  "name": "Cross-Modal Hierarchical Control",
+  "url": "https://openneuro.org/datasets/ds006628"
+ },
+ "ds007522": {
+  "license": "CC0",
+  "recordings": 246,
+  "snapshot": "2.0.1",
+  "name": "Precision Aging Network: Closing the Gap Between Cognitive Healthspan and Human Lifespan",
+  "url": "https://openneuro.org/datasets/ds007522"
+ },
+ "ds007694": {
+  "license": "CC0",
+  "recordings": 130,
+  "snapshot": "1.0.2",
+  "name": "GRACE",
+  "url": "https://openneuro.org/datasets/ds007694"
+ }
+}

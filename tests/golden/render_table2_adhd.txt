@@ -1,0 +1,17 @@
+% tab:adhd
+\multicolumn{5}{l}{\emph{reads the full scan}} \\
+$\mathrm{FC}^{\alpha^{*}}$ (ours) & 79.8k & Sch-400 & full & $\mathbf{0.565 \pm .007}$$^{*}$ \\
+FC & 79.8k & Sch-400 & full & $0.560 \pm .009$ \\
+\cmidrule(lr){1-5}
+F-BERT-8M (ours) & 8.1M & Sch-450 & full & $0.504 \pm .004$ \\
+F-BERT-1M (ours) & 0.85M & Sch-450 & full & $\underline{0.523 \pm .020}$ \\
+Brain-Semantoks & 63M & Sch-457 & full$^{\S}$ & $\mathbf{0.557 \pm .002}$ \\
+\midrule
+\multicolumn{5}{l}{\emph{reads a window of the scan}} \\
+$\mathrm{FC}^{\alpha^{*}}$ (ours) & 101k & Sch-450 & 2.4m & $0.538 \pm .019$ \\
+FC & 101k & Sch-450 & 2.4m & $\mathbf{0.545 \pm .030}$ \\
+\cmidrule(lr){1-5}
+F-BERT-1M (ours) & 0.85M & Sch-450 & 2.4m & $\mathbf{0.574 \pm .003}$$^{*}$ \\
+F-BERT-8M (ours) & 8.1M & Sch-450 & 2.4m & $\underline{0.557 \pm .021}$ \\
+Brain-Semantoks & 63M & Sch-457 & 2.7m & $0.537 \pm .013$ \\
+Brain-JEPA & 86M & Sch-450 & 1.9m & $0.508 \pm .018$ \\

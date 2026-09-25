@@ -1,0 +1,14 @@
+{
+ "note": "Each dataset in the corpus keeps its own OpenNeuro licence; windows derived from a dataset inherit that licence. All datasets are public-domain (CC0/PDDL) or attribution-only except those listed under non_commercial.",
+ "non_commercial": [
+  "ds001338"
+ ],
+ "license_counts": {
+  "CC0": 138,
+  "PDDL 1.0": 6,
+  "(not stated)": 16,
+  "CC BY-NC 4.0": 1,
+  "CC BY 4.0": 1
+ },
+ "per_dataset": "licenses.json"
+}
