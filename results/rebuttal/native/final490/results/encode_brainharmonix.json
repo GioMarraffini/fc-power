@@ -1,0 +1,24 @@
+{
+ "model": "brainharmonix",
+ "n": 955,
+ "arms": {
+  "demeaned": {
+   "input_sd": 50.334678649902344,
+   "within_row_sd": 46.64186477661133,
+   "row_mean_sd": 9.749202263265033e-07,
+   "embedding_sd_across_subjects": 0.09890923649072647
+  },
+  "zscore": {
+   "input_sd": 0.9999986886978149,
+   "within_row_sd": 0.9999973773956299,
+   "row_mean_sd": 5.2247335347033186e-09,
+   "embedding_sd_across_subjects": 0.08705411106348038
+  },
+  "robust": {
+   "input_sd": 0.7774324417114258,
+   "within_row_sd": 0.04337313771247864,
+   "row_mean_sd": 0.7304441928863525,
+   "embedding_sd_across_subjects": 0.20626284182071686
+  }
+ }
+}

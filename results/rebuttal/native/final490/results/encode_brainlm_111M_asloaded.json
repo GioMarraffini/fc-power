@@ -1,0 +1,66 @@
+{
+ "model": "brainlm_111M_asloaded",
+ "n": 955,
+ "arms": {
+  "paper_stored": {
+   "input": {
+    "mean": 0.0015999481547623873,
+    "std": 1.0056867599487305,
+    "min": -9.970873832702637,
+    "max": 9.691400527954102,
+    "abs_p99": 2.5869688987731934,
+    "within_row_std": 0.9962552785873413,
+    "between_row_std_of_means": 0.08359052240848541
+   },
+   "embedding_std_across_subjects": 0.04782267287373543
+  },
+  "tutorial_column-ysort-div": {
+   "input": {
+    "mean": 0.08392999321222305,
+    "std": 0.015937209129333496,
+    "min": 0.0,
+    "max": 0.17720802128314972,
+    "abs_p99": 0.12379954755306244,
+    "within_row_std": 0.00040848704520612955,
+    "between_row_std_of_means": 0.0157629307359457
+   },
+   "embedding_std_across_subjects": 0.0010167646687477827
+  },
+  "zscore-ysort-div": {
+   "input": {
+    "mean": -0.0003031392116099596,
+    "std": 0.17805038392543793,
+    "min": -1.368515968322754,
+    "max": 1.2564842700958252,
+    "abs_p99": 0.4583829939365387,
+    "within_row_std": 0.176732137799263,
+    "between_row_std_of_means": 0.014442685060203075
+   },
+   "embedding_std_across_subjects": 0.009820525534451008
+  },
+  "robust-ysort-div": {
+   "input": {
+    "mean": 0.0007465803646482527,
+    "std": 0.14444883167743683,
+    "min": -2.2271900177001953,
+    "max": 2.814711332321167,
+    "abs_p99": 0.4099045991897583,
+    "within_row_std": 0.13890261948108673,
+    "between_row_std_of_means": 0.012375094927847385
+   },
+   "embedding_std_across_subjects": 0.008272098377346992
+  },
+  "robust_raw-ysort-div": {
+   "input": {
+    "mean": 0.0033035899978131056,
+    "std": 0.13719980418682098,
+    "min": -1.1073343753814697,
+    "max": 1.1328874826431274,
+    "abs_p99": 0.3837187886238098,
+    "within_row_std": 0.008327236399054527,
+    "between_row_std_of_means": 0.13034430146217346
+   },
+   "embedding_std_across_subjects": 0.01991628296673298
+  }
+ }
+}

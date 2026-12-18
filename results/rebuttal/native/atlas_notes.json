@@ -1,0 +1,30 @@
+{
+ "sch17": {
+  "path": "Schaefer2018_400Parcels_17Networks_order_FSLMNI152_2mm.nii.gz",
+  "voxels": 132032,
+  "resampled_to_bold_grid": false,
+  "labels_above_n": 0,
+  "min_voxels_per_parcel": 56
+ },
+ "sch7": {
+  "path": "Schaefer2018_400Parcels_7Networks_order_FSLMNI152_2mm.nii.gz",
+  "voxels": 132032,
+  "resampled_to_bold_grid": false,
+  "labels_above_n": 0,
+  "min_voxels_per_parcel": 56
+ },
+ "tian": {
+  "path": "Tian_Subcortex_S3_3T.nii.gz",
+  "voxels": 7984,
+  "resampled_to_bold_grid": false,
+  "labels_above_n": 0,
+  "min_voxels_per_parcel": 42
+ },
+ "a424": {
+  "path": "A424+2mm.nii.gz",
+  "voxels": 133743,
+  "resampled_to_bold_grid": false,
+  "labels_above_n": 0,
+  "min_voxels_per_parcel": 1
+ }
+}

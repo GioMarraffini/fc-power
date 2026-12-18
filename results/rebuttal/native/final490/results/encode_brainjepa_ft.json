@@ -1,0 +1,261 @@
+{
+ "model": "brainjepa_ft",
+ "n": 955,
+ "arms": {
+  "paper_stored": {
+   "input": {
+    "mean": 0.006383247207850218,
+    "std": 0.9876351356506348,
+    "min": -6.258924961090088,
+    "max": 8.47690200805664,
+    "abs_p99": 2.554992198944092,
+    "within_row_std": 0.9686678051948547,
+    "between_row_std_of_means": 0.06832145899534225
+   },
+   "embedding_std_across_subjects": 0.508350670337677,
+   "authors_sex_classifier_auc": 0.49812786876580295,
+   "authors_sex_classifier_auc_either_sign": 0.501872131234197,
+   "authors_sex_classifier_frac_class1": 0.3204188481675393
+  },
+  "zbp-paper-consec": {
+   "input": {
+    "mean": 0.015162670984864235,
+    "std": 0.9602197408676147,
+    "min": -5.441564083099365,
+    "max": 6.216766357421875,
+    "abs_p99": 2.4811205863952637,
+    "within_row_std": 0.9417072534561157,
+    "between_row_std_of_means": 0.08671166747808456
+   },
+   "embedding_std_across_subjects": 0.5078620314598083,
+   "authors_sex_classifier_auc": 0.48977155593928134,
+   "authors_sex_classifier_auc_either_sign": 0.5102284440607187,
+   "authors_sex_classifier_frac_class1": 0.3706806282722513
+  },
+  "zbp-paper-stride3": {
+   "input": {
+    "mean": 0.0019044347573071718,
+    "std": 1.0010955333709717,
+    "min": -6.323104381561279,
+    "max": 7.504373073577881,
+    "abs_p99": 2.6552987098693848,
+    "within_row_std": 1.0010013580322266,
+    "between_row_std_of_means": 0.009831811301410198
+   },
+   "embedding_std_across_subjects": 0.2846432328224182,
+   "authors_sex_classifier_auc": 0.46608579206568757,
+   "authors_sex_classifier_auc_either_sign": 0.5339142079343124,
+   "authors_sex_classifier_frac_class1": 0.9235602094240838
+  },
+  "robust-paper-consec": {
+   "input": {
+    "mean": 0.019185053184628487,
+    "std": 0.7771961688995361,
+    "min": -7.0226149559021,
+    "max": 6.465127468109131,
+    "abs_p99": 2.156372308731079,
+    "within_row_std": 0.04730831831693649,
+    "between_row_std_of_means": 0.7373761534690857
+   },
+   "embedding_std_across_subjects": 0.5854905843734741,
+   "authors_sex_classifier_auc": 0.47386064295594105,
+   "authors_sex_classifier_auc_either_sign": 0.5261393570440589,
+   "authors_sex_classifier_frac_class1": 0.4743455497382199
+  },
+  "robust-paper-stride3": {
+   "input": {
+    "mean": 0.01921986974775791,
+    "std": 0.7772409319877625,
+    "min": -7.032806873321533,
+    "max": 6.465127468109131,
+    "abs_p99": 2.1567788124084473,
+    "within_row_std": 0.04771122708916664,
+    "between_row_std_of_means": 0.737406313419342
+   },
+   "embedding_std_across_subjects": 0.5854026675224304,
+   "authors_sex_classifier_auc": 0.47538477803131085,
+   "authors_sex_classifier_auc_either_sign": 0.5246152219686891,
+   "authors_sex_classifier_frac_class1": 0.47853403141361256
+  },
+  "robust_gz-paper-consec": {
+   "input": {
+    "mean": 4.802707553608343e-05,
+    "std": 0.9999447464942932,
+    "min": -7.62168025970459,
+    "max": 6.398011684417725,
+    "abs_p99": 2.5600242614746094,
+    "within_row_std": 0.06730684638023376,
+    "between_row_std_of_means": 0.9968703985214233
+   },
+   "embedding_std_across_subjects": 0.557354748249054,
+   "authors_sex_classifier_auc": 0.4416247456104029,
+   "authors_sex_classifier_auc_either_sign": 0.5583752543895971,
+   "authors_sex_classifier_frac_class1": 0.3612565445026178
+  },
+  "robust_gz-paper-stride3": {
+   "input": {
+    "mean": 0.00010199694224866107,
+    "std": 1.0000015497207642,
+    "min": -7.632894039154053,
+    "max": 6.408874034881592,
+    "abs_p99": 2.559480667114258,
+    "within_row_std": 0.06789550930261612,
+    "between_row_std_of_means": 0.9969088435173035
+   },
+   "embedding_std_across_subjects": 0.5577953457832336,
+   "authors_sex_classifier_auc": 0.4432678160818276,
+   "authors_sex_classifier_auc_either_sign": 0.5567321839181725,
+   "authors_sex_classifier_frac_class1": 0.35916230366492147
+  },
+  "gz-paper-consec": {
+   "input": {
+    "mean": 1.147908278653631e-05,
+    "std": 1.0000063180923462,
+    "min": -4.744848251342773,
+    "max": 3.965658187866211,
+    "abs_p99": 2.645230531692505,
+    "within_row_std": 0.024070633575320244,
+    "between_row_std_of_means": 0.9996428489685059
+   },
+   "embedding_std_across_subjects": 0.31950846314430237,
+   "authors_sex_classifier_auc": 0.43519342419410256,
+   "authors_sex_classifier_auc_either_sign": 0.5648065758058974,
+   "authors_sex_classifier_frac_class1": 0.030366492146596858
+  },
+  "gz-paper-stride3": {
+   "input": {
+    "mean": 3.108481178060174e-05,
+    "std": 1.0000075101852417,
+    "min": -4.743677616119385,
+    "max": 3.9722182750701904,
+    "abs_p99": 2.6452531814575195,
+    "within_row_std": 0.02427654340863228,
+    "between_row_std_of_means": 0.9996422529220581
+   },
+   "embedding_std_across_subjects": 0.3196064531803131,
+   "authors_sex_classifier_auc": 0.43536081475151317,
+   "authors_sex_classifier_auc_either_sign": 0.5646391852484869,
+   "authors_sex_classifier_frac_class1": 0.02931937172774869
+  },
+  "zbp-native-consec": {
+   "input": {
+    "mean": 0.015162670984864235,
+    "std": 0.9602197408676147,
+    "min": -5.441564083099365,
+    "max": 6.216766357421875,
+    "abs_p99": 2.4811205863952637,
+    "within_row_std": 0.9417072534561157,
+    "between_row_std_of_means": 0.08671166747808456
+   },
+   "embedding_std_across_subjects": 0.5002148151397705,
+   "authors_sex_classifier_auc": 0.4813271428193856,
+   "authors_sex_classifier_auc_either_sign": 0.5186728571806144,
+   "authors_sex_classifier_frac_class1": 0.4167539267015707
+  },
+  "zbp-native-stride3": {
+   "input": {
+    "mean": 0.0019044347573071718,
+    "std": 1.0010956525802612,
+    "min": -6.323104381561279,
+    "max": 7.504373073577881,
+    "abs_p99": 2.6552987098693848,
+    "within_row_std": 1.0010013580322266,
+    "between_row_std_of_means": 0.009831811301410198
+   },
+   "embedding_std_across_subjects": 0.2782846987247467,
+   "authors_sex_classifier_auc": 0.5054225730571683,
+   "authors_sex_classifier_auc_either_sign": 0.5054225730571683,
+   "authors_sex_classifier_frac_class1": 0.9486910994764398
+  },
+  "robust-native-consec": {
+   "input": {
+    "mean": 0.019185055047273636,
+    "std": 0.7771961688995361,
+    "min": -7.0226149559021,
+    "max": 6.465127468109131,
+    "abs_p99": 2.156372308731079,
+    "within_row_std": 0.04730831831693649,
+    "between_row_std_of_means": 0.7373761534690857
+   },
+   "embedding_std_across_subjects": 0.5935400724411011,
+   "authors_sex_classifier_auc": 0.42341000995533307,
+   "authors_sex_classifier_auc_either_sign": 0.5765899900446669,
+   "authors_sex_classifier_frac_class1": 0.6031413612565445
+  },
+  "robust-native-stride3": {
+   "input": {
+    "mean": 0.01921986974775791,
+    "std": 0.7772408723831177,
+    "min": -7.032806873321533,
+    "max": 6.465127468109131,
+    "abs_p99": 2.1567788124084473,
+    "within_row_std": 0.04771122708916664,
+    "between_row_std_of_means": 0.737406313419342
+   },
+   "embedding_std_across_subjects": 0.5935124754905701,
+   "authors_sex_classifier_auc": 0.4244980485785018,
+   "authors_sex_classifier_auc_either_sign": 0.5755019514214982,
+   "authors_sex_classifier_frac_class1": 0.6031413612565445
+  },
+  "robust_gz-native-consec": {
+   "input": {
+    "mean": 4.802676266990602e-05,
+    "std": 0.9999447464942932,
+    "min": -7.62168025970459,
+    "max": 6.398011684417725,
+    "abs_p99": 2.5600242614746094,
+    "within_row_std": 0.06730684638023376,
+    "between_row_std_of_means": 0.9968703985214233
+   },
+   "embedding_std_across_subjects": 0.5910646319389343,
+   "authors_sex_classifier_auc": 0.4376866624965861,
+   "authors_sex_classifier_auc_either_sign": 0.562313337503414,
+   "authors_sex_classifier_frac_class1": 0.5570680628272251
+  },
+  "robust_gz-native-stride3": {
+   "input": {
+    "mean": 0.00010199699318036437,
+    "std": 1.0000015497207642,
+    "min": -7.632894039154053,
+    "max": 6.408874034881592,
+    "abs_p99": 2.559480667114258,
+    "within_row_std": 0.06789550930261612,
+    "between_row_std_of_means": 0.9969088435173035
+   },
+   "embedding_std_across_subjects": 0.5912361145019531,
+   "authors_sex_classifier_auc": 0.43784083800999063,
+   "authors_sex_classifier_auc_either_sign": 0.5621591619900094,
+   "authors_sex_classifier_frac_class1": 0.5602094240837696
+  },
+  "gz-native-consec": {
+   "input": {
+    "mean": 1.1479481145215686e-05,
+    "std": 1.0000063180923462,
+    "min": -4.744848251342773,
+    "max": 3.965658187866211,
+    "abs_p99": 2.645230531692505,
+    "within_row_std": 0.024070629850029945,
+    "between_row_std_of_means": 0.9996428489685059
+   },
+   "embedding_std_across_subjects": 0.3198370933532715,
+   "authors_sex_classifier_auc": 0.3995039953483045,
+   "authors_sex_classifier_auc_either_sign": 0.6004960046516955,
+   "authors_sex_classifier_frac_class1": 0.04293193717277487
+  },
+  "gz-native-stride3": {
+   "input": {
+    "mean": 3.108488817815669e-05,
+    "std": 1.0000075101852417,
+    "min": -4.743677616119385,
+    "max": 3.9722182750701904,
+    "abs_p99": 2.6452531814575195,
+    "within_row_std": 0.02427654154598713,
+    "between_row_std_of_means": 0.9996422529220581
+   },
+   "embedding_std_across_subjects": 0.3198162615299225,
+   "authors_sex_classifier_auc": 0.39898860863206675,
+   "authors_sex_classifier_auc_either_sign": 0.6010113913679332,
+   "authors_sex_classifier_frac_class1": 0.04293193717277487
+  }
+ }
+}
