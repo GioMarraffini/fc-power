@@ -12,7 +12,7 @@ import numpy as np, pandas as pd
 from sklearn.svm import SVC
 from sklearn.metrics import roc_auc_score, balanced_accuracy_score
 
-from paths import BENCH, FMF, RESULTS
+from paths import BENCH, FMF, NATIVE, RESULTS
 
 D = BENCH
 OURS = (f"{D}/feats_abide_sch400.npz" if os.environ.get("BENCH_SCH400")
@@ -23,11 +23,11 @@ RIDGES = (1e-2, 1e-1, 1, 10, 100)
 
 OURKEY = {"FC": "fc", "FC^0.35": "fcp", }
 FM = {
-      "Brain-JEPA": "abide_brainjepa.npz",
+      "Brain-JEPA": f"{NATIVE}/cohorts/abide/fm/abide_brainjepa_native.npz",
       "BrainMass": "abide_brainmass.npz",
-      "BrainLM": "abide_brainlm.npz",
-      "BrainHarmonix": "abide_brainharmonix.npz",
-      "BrainLM-650M": "abide_brainlm650.npz",
+      "BrainLM": f"{NATIVE}/cohorts/abide/fm/abide_brainlm_native.npz",
+      "BrainHarmonix": f"{NATIVE}/cohorts/abide/fm/abide_brainharmonix_native.npz",
+      "BrainLM-650M": f"{NATIVE}/cohorts/abide/fm/abide_brainlm650_native.npz",
       "Brain-Semantoks": "abide_semantoks.npz",
       "CKA-small": "abide_ckasmall.npz",
       "KL-small": "abide_klsmall.npz",
@@ -67,7 +67,8 @@ def featmap(name):
     if name in OURKEY:
         d = np.load(OURS, allow_pickle=True, mmap_mode="r"); sids = [str(s) for s in d["sids"]]
         X = np.asarray(d[OURKEY[name]], np.float32); return {s: X[i] for i, s in enumerate(sids)}
-    d = np.load(f"{FMF}/{FM[name]}", allow_pickle=True, mmap_mode="r")
+    p = FM[name] if os.path.isabs(FM[name]) or FM[name].startswith(NATIVE) else f"{FMF}/{FM[name]}"
+    d = np.load(p, allow_pickle=True, mmap_mode="r")
     sids = np.concatenate([d["train_subjects"], d["test_subjects"]]).astype(str)
     X = np.concatenate([np.asarray(d["train_pooled_embeddings"]), np.asarray(d["test_pooled_embeddings"])]).astype(np.float32)
     return {s: X[i] for i, s in enumerate(sids)}

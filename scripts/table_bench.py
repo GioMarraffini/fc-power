@@ -54,8 +54,8 @@ INPUT_HCP = {
     "Brain-Semantoks": ("63M", "Sch-457", "57.6m$^{\\S}$"), "BrainMass": ("10.2M", "Sch-100", "57.6m"),
     "FC^0.35-144s": ("101k", "Sch-450", "2.4m"), "FC-144s": ("101k", "Sch-450", "2.4m"),
     "CKA-small-144s": ("0.85M", "Sch-450", "2.4m"), "CKA-big-144s": ("8.1M", "Sch-450", "2.4m"),
-    "Brain-Semantoks-160s": ("63M", "Sch-457", "2.7m"), "BrainHarmonix": ("88M", "Sch-400", "6.4m"),
-    "BrainLM-111M": ("113M", "A424", "2.4m"), "Brain-JEPA": ("86M", "Sch-450", "1.9m"),
+    "Brain-Semantoks-160s": ("63M", "Sch-457", "2.7m"), "BrainHarmonix": ("88M", "Sch-400", "5.9m"),
+    "BrainLM-111M": ("113M", "A424", "2.4m"), "Brain-JEPA": ("86M", "Sch-450", "5.8m"),
     "BrainLM-650M": ("658M", "A424", "2.4m"),
 }
 SHORT = {"FC^0.35": r"$\mathrm{FC}^{\alpha^{*}}$", "FC": "FC", "CKA-big": "F-BERT-8M",

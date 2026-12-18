@@ -20,7 +20,7 @@ import numpy as np, pandas as pd
 from sklearn.svm import SVC
 from sklearn.metrics import balanced_accuracy_score, roc_auc_score
 
-from paths import BENCH, DEMO, FMF, HCP, RESULTS
+from paths import BENCH, DEMO, FMF, HCP, NATIVE, RESULTS
 
 OURS = (f"{BENCH}/feats_hcp_cog_sch400.npz" if os.environ.get("BENCH_SCH400")
         else f"{BENCH}/feats_hcp_cog.npz")
@@ -31,15 +31,19 @@ RIDGES = (1e-2, 1e-1, 1, 10, 100)
 REG_TARGETS = ["cognition_factor", "PMAT24_A_CR", "ReadEng_Unadj", "PicVocab_Unadj"]
 
 # (name, kind, path, key)  kind: ours | fm2 (train_<key>) | bert (train_pooled_embeddings)
+#                           | native (subjects, X__<key>: scripts/benchmark/native/)
+# BrainLM, Brain-JEPA and BrainHarmonix read the inputs their released code prepares
+# (regional BOLD level kept, the rows and scaling of that code) and, for BrainLM, the
+# checkpoint tensors verified one by one; README, "Published encoders".
 ENCODERS = [
     ("FC^0.35",        "ours", OURS, "fcp"),
     ("FC",             "ours", OURS, "fc"),
     ("BrainMass",      "fm2",  f"{HCP}/brainmass_features.npz", "representations"),
-    ("BrainLM-111M",   "fm2",  f"{HCP}/brainlm_111M_features.npz", "cls_embeddings"),
-    ("BrainLM-650M",   "fm2",  f"{HCP}/brainlm_650M_features.npz", "cls_embeddings"),
-    ("Brain-JEPA",     "fm2",  f"{HCP}/brainjepa_features.npz", "pooled_embeddings"),
+    ("BrainLM-111M",   "native", f"{NATIVE}/hcp/brainlm_111M.npz", "robust_raw-ysort-div"),
+    ("BrainLM-650M",   "native", f"{NATIVE}/hcp/brainlm_650M.npz", "robust_raw-ysort-div"),
+    ("Brain-JEPA",     "native", f"{NATIVE}/hcp/brainjepa.npz", "robust-native-stride3"),
     ("BrainHarmony",   "fm2",  f"{HCP}/brainharmony_features.npz", "pooled_embeddings"),
-    ("BrainHarmony-17n", "fm2",  f"{HCP}/brainharmony_features_17n.npz", "pooled_embeddings"),
+    ("BrainHarmony-17n", "native", f"{NATIVE}/hcp/brainharmonix.npz", "robust"),
     ("Brain-Semantoks", "bert", f"{FMF}/semantoks_features.npz", None),
     ("CKA-small-144s", "bert", f"{FMF}/ckasmall_144s.npz", None),
     ("CKA-small-full", "bert", f"{FMF}/ckasmall_full.npz", None),
@@ -77,6 +81,8 @@ def _subjects(kind, path, key):
     d = np.load(path, allow_pickle=True, mmap_mode="r")
     if kind == "ours":
         return [str(s) for s in d["sids"]]
+    if kind == "native":
+        return [str(s) for s in d["subjects"]]
     return list(np.concatenate([d["train_subjects"], d["test_subjects"]]).astype(str))
 
 
@@ -84,6 +90,8 @@ def _featmap(kind, path, key):
     d = np.load(path, allow_pickle=True, mmap_mode="r")
     if kind == "ours":
         sids = [str(s) for s in d["sids"]]; X = np.asarray(d[key], np.float32)
+    elif kind == "native":
+        sids = [str(s) for s in d["subjects"]]; X = np.asarray(d[f"X__{key}"], np.float32)
     else:
         stem = key if kind == "fm2" else "pooled_embeddings"
         sids = np.concatenate([d["train_subjects"], d["test_subjects"]]).astype(str)
