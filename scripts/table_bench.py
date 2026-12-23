@@ -47,6 +47,11 @@ OURS = {"CKA-big", "CKA-small", "CKA-big-144s", "CKA-small-144s"}
 PUBLISHED_FULL = ["Brain-Semantoks", "BrainMass"]
 PUBLISHED_WIN = ["Brain-Semantoks-160s", "BrainHarmonix", "BrainLM-111M",
                  "Brain-JEPA", "BrainLM-650M"]
+# These read inputs that keep each region's mean signal level. That level alone, with no
+# model, identifies about 0.92 of the CoRR scans (results/benchmark/meanlevel_*.json), so
+# their fingerprint entries carry a dagger and take no part in the bold and underline.
+PUBLISHED_NATIVE = ["BrainHarmonix", "BrainLM-111M", "Brain-JEPA", "BrainLM-650M"]
+DAGGER = "$^{\\dagger}$"
 # params, parcels, scan on HCP-YA
 INPUT_HCP = {
     "FC^0.35": ("79.8k", "Sch-400", "57.6m"), "FC": ("79.8k", "Sch-400", "57.6m"),
@@ -95,23 +100,31 @@ def fmt_p(p):
     return f"${m}{{\\times}}10^{{{e}}}$"
 
 
-def decorate(cells, groups, sig):
+def decorate(cells, groups, sig, apart=frozenset()):
     """cells[key][col] = (value, std, nd); returns the LaTeX per cell.
 
     groups: list of (keys, mark_second) blocks in which bold is assigned;
-    sig[(key, col)] = True where the asterisk goes.
+    sig[(key, col)] = True where the asterisk goes. Values equal at the printed
+    precision share the bold; the second best is underlined only when one value
+    holds that rank. Cells in `apart`, a set of (key, col), are printed with a
+    dagger and are left out of the bold and the underline.
     """
     tex = {}
     for keys, second in groups:
         cols = {c for k in keys for c in cells[k]}
         for c in cols:
-            ranked = sorted(((cells[k][c][0], k) for k in keys if c in cells[k]), reverse=True)
-            for i, (_, k) in enumerate(ranked):
+            shown = {k: f"{cells[k][c][0]:.{cells[k][c][2]}f}" for k in keys if c in cells[k] and (k, c) not in apart}
+            levels = sorted(set(shown.values()), key=float, reverse=True)
+            for k in keys:
+                if c not in cells[k]:
+                    continue
                 v, sd, nd = cells[k][c]
                 s = f"${fmt(v, sd, nd)}$"
-                if i == 0:
+                if (k, c) in apart:
+                    s += DAGGER
+                elif shown[k] == levels[0]:
                     s = f"$\\mathbf{{{fmt(v, sd, nd)}}}$"
-                elif i == 1 and second:
+                elif second and shown[k] == levels[1] and list(shown.values()).count(shown[k]) == 1:
                     s = f"$\\underline{{{fmt(v, sd, nd)}}}$"
                 if sig.get((k, c)):
                     s += "$^{*}$"
@@ -151,7 +164,7 @@ def render_bench():
     tests = {"composite": ps, "sex": pc["sex"]["tests"], "age": pc["age"]["tests"],
              "fingerprint": corr["tests"]}
     # the composite tests name the full-scan encoders with a -full suffix
-    alias = {"CKA-big": "CKA-big-full", "CKA-small": "CKA-small-full"}
+    alias = {"CKA-big": "CKA-big-full", "CKA-small": "CKA-small-full", "BrainHarmonix": "BrainHarmony-17n"}
 
     def sig(a, b, c):
         t = tests[c]
@@ -160,6 +173,7 @@ def render_bench():
             a, b = alias.get(a, a), alias.get(b, b)
         return wins(t, a, b, pk)
 
+    apart = {(k, "fingerprint") for k in PUBLISHED_NATIVE}
     S = {}
     for c in cols:
         S[("FC^0.35", c)] = sig("FC^0.35", "FC", c)
@@ -167,10 +181,11 @@ def render_bench():
         for k in ("CKA-big", "CKA-small"):
             S[(k, c)] = sig(k, best_published(vals, PUBLISHED_FULL, c), c)
         for k in ("CKA-big-144s", "CKA-small-144s"):
-            S[(k, c)] = sig(k, best_published(vals, PUBLISHED_WIN, c), c)
+            comparable = [p for p in PUBLISHED_WIN if (p, c) not in apart]
+            S[(k, c)] = sig(k, best_published(vals, comparable, c), c)
     groups = [([k for _, _, k in FULL_FC], False), ([k for _, _, k in FULL_FM], True),
               ([k for _, _, k in WIN_FC], False), ([k for _, _, k in WIN_FM], True)]
-    T = decorate(cells, groups, S)
+    T = decorate(cells, groups, S, apart)
     lines = [r"\multicolumn{8}{l}{\emph{reads the full scan}} \\"]
     for block, sep in ((FULL_FC, r"\cmidrule(lr){1-8}"), (FULL_FM, r"\midrule"),
                        (WIN_FC, r"\cmidrule(lr){1-8}"), (WIN_FM, None)):
@@ -236,7 +251,7 @@ def render_adhd():
     full_fc = [k for _, _, k in FULL_FC]
     full_fm = [k for k in ("CKA-big", "CKA-small", "Brain-Semantoks") if k in D]
     win_fc = [k for _, _, k in WIN_FC]
-    win_fm = [k for k in ("CKA-small-144s", "CKA-big-144s", "Brain-Semantoks-160s", "Brain-JEPA") if k in D]
+    win_fm = [k for _, _, k in WIN_FM if k in D]
     keys = full_fc + full_fm + win_fc + win_fm
     cells = {k: {"adhd": (D[k]["ADHD_auc"], D[k]["ADHD_auc_std"], 3)} for k in keys}
     vals = {k: {"adhd": cells[k]["adhd"][0]} for k in keys}
@@ -282,6 +297,7 @@ PAIRS_HCP = [("FC^0.35", "FC"), ("FC^0.35", "CKA-big"), ("FC^0.35", "CKA-small")
              ("FC^0.35-144s", "CKA-small-144s"), ("FC^0.35-144s", "CKA-big-144s"),
              ("CKA-small-144s", "Brain-Semantoks-160s"), ("CKA-big-144s", "Brain-Semantoks-160s"),
              ("CKA-small-144s", "CKA-big-144s")]
+PAIRS_HCP +=[(o, p) for o in ("CKA-big-144s", "CKA-small-144s") for p in PUBLISHED_NATIVE]
 TOP_HCP = ["FC^0.35", "FC", "CKA-big", "CKA-small", "Brain-Semantoks", "BrainMass",
            "FC^0.35-144s", "FC-144s", "CKA-small-144s", "CKA-big-144s", "Brain-Semantoks-160s"]
 
@@ -290,16 +306,16 @@ def render_paired():
     ps = J(V / "paired_scorer_sch400.json")
     pc = J(V / "paired_hcp_clf.json")
     corr = J(V / "paired_corr.json")["tests"]
-    alias = {"CKA-big": "CKA-big-full", "CKA-small": "CKA-small-full"}
+    alias = {"CKA-big": "CKA-big-full", "CKA-small": "CKA-small-full", "BrainHarmonix": "BrainHarmony-17n"}
     lines = []
-    for k in TOP_HCP:
+    for k in TOP_HCP + PUBLISHED_NATIVE:
         a = alias.get(k, k)
         lines.append(f"{SHORT[k]} & ${ps['pooled'][a]:.3f}$ & ${ps['fold_mean'][a]:.3f} \\pm {ps['fold_std'][a]:.3f}$ \\\\")
     lines.append(r"\midrule")
     for a, b in PAIRS_HCP:
         cells = [pair_cell(ps["tests"], alias.get(a, a), alias.get(b, b)),
                  pair_cell(pc["sex"]["tests"], a, b), pair_cell(pc["age"]["tests"], a, b),
-                 pair_cell(corr, a, b, "p_mcnemar")]
+                 pair_cell(corr, a, b, "p_mcnemar") + (DAGGER if b in PUBLISHED_NATIVE else "")]
         lines.append(f"{SHORT[a]} & {SHORT[b]} & " + " & ".join(cells) + r" \\")
     return lines
 
@@ -323,6 +339,8 @@ def render_paired_aomic():
     pd_ = J(V / "paired_adhd.json")["adhd"]["tests"]
     lines = []
     for k in TOP_AOMIC:
+        if k not in pa["pooled"]:
+            continue
         lines.append(f"{SHORT[k]} & ${pa['pooled'][k]:.3f}$ & ${pa['fold_mean'][k]:.3f} \\pm {pa['fold_std'][k]:.3f}$ \\\\")
     lines.append(r"\midrule")
     for a, b in PAIRS_AOMIC:

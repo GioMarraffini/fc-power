@@ -1,12 +1,14 @@
 """Paired corrected resampled t-tests on the exact per-fold r of the Table 2 scorer."""
-import json, sys
+import json, os, sys
 import numpy as np, pandas as pd
 import score_hcp as R
 from paths import VERIFY
 from fcpower.readout import nadeau_bengio
 OUT = f"{VERIFY}/paired_scorer_sch400.json"
+OURS = ("CKA-small-144s", "CKA-big-144s", "CKA-small-full", "CKA-big-full")
+PUB_WIN = ("BrainHarmony-17n", "BrainLM-111M", "Brain-JEPA", "BrainLM-650M")
 NAMES = ("FC^0.35", "FC", "CKA-big-full", "CKA-small-full", "Brain-Semantoks", "BrainMass",
-         "FC^0.35-144s", "FC-144s", "CKA-small-144s", "CKA-big-144s", "Brain-Semantoks-160s")
+         "FC^0.35-144s", "FC-144s", "CKA-small-144s", "CKA-big-144s", "Brain-Semantoks-160s") + PUB_WIN
 
 def krr_folds(K, y, groups, reps=R.NREPS_REG, folds=R.NFOLDS, ridges=R.RIDGES):
     yz = (y - y.mean()) / (y.std() + 1e-8)
@@ -34,8 +36,8 @@ def krr_folds(K, y, groups, reps=R.NREPS_REG, folds=R.NFOLDS, ridges=R.RIDGES):
     return np.array(fold_rs), float(np.mean(pool_rs))
 
 fam = {str(r["participant_id"]).split(".")[0]: str(r["Family_ID"]) for _, r in pd.read_csv(f"{R.HCP}/family_ids.csv").iterrows()}
-enc = {nm: (k, p, ky) for nm, k, p, ky in R.ENCODERS if nm in NAMES}
-assert set(enc) == set(NAMES), set(NAMES) - set(enc)
+enc = {nm: (k, p, ky) for nm, k, p, ky in R.ENCODERS if nm in NAMES and os.path.exists(p)}
+print("no feature file:", sorted(set(NAMES) - set(enc)), flush=True)
 common = set(fam)
 for nm, (k, p, ky) in enc.items(): common &= set(R._subjects(k, p, ky))
 common = sorted(common)
@@ -58,10 +60,12 @@ PAIRS = (("FC^0.35", "FC"), ("FC^0.35", "CKA-big-full"), ("FC^0.35", "CKA-small-
          ("FC^0.35-144s", "FC-144s"), ("CKA-small-144s", "FC-144s"), ("CKA-big-144s", "FC-144s"),
          ("FC^0.35-144s", "CKA-small-144s"), ("FC^0.35-144s", "CKA-big-144s"),
          ("CKA-small-144s", "Brain-Semantoks-160s"), ("CKA-big-144s", "Brain-Semantoks-160s"), ("CKA-small-144s", "CKA-big-144s"))
+PAIRS += tuple((o, p) for o in OURS for p in PUB_WIN)
 res = {}
 for a, b in PAIRS:
+    if a not in per or b not in per: continue
     t, pv, delta = nadeau_bengio(per[a], per[b]); wins = int((per[a] > per[b]).sum())
     res[f"{a} vs {b}"] = {"delta": delta, "t": t, "p_NB": pv, "wins": wins, "n": len(per[a])}
     print(f"{a} vs {b}: delta={delta:+.4f} t={t:.2f} p_NB={pv:.4g} wins {wins}/{len(per[a])}", flush=True)
-json.dump({"pooled": pooled, "fold_mean": {k: float(v.mean()) for k, v in per.items()}, "fold_std": {k: float(v.std()) for k, v in per.items()},
+json.dump({"n": len(common), "pooled": pooled, "fold_mean": {k: float(v.mean()) for k, v in per.items()}, "fold_std": {k: float(v.std()) for k, v in per.items()},
            "per_fold": {k: v.tolist() for k, v in per.items()}, "tests": res}, open(OUT, "w"), indent=1)

@@ -1,21 +1,21 @@
 % tab:cohorts
 \multicolumn{8}{l}{\emph{reads the full scan}} \\
-$\mathrm{FC}^{\alpha^{*}}$ (ours) & 79.8k & Sch-400 & full & $\mathbf{0.430 \pm .087}$$^{*}$ & $\mathbf{0.97 \pm .02}$$^{*}$ & $\mathbf{0.55 \pm .04}$ & $\mathbf{0.778 \pm .083}$ \\
-FC & 79.8k & Sch-400 & full & $0.368 \pm .095$ & $0.90 \pm .03$ & $0.53 \pm .04$ & $0.751 \pm .092$ \\
+$\mathrm{FC}^{\alpha^{*}}$ (ours) & 79.8k & Sch-400 & full & $\mathbf{0.425 \pm .083}$$^{*}$ & $\mathbf{0.97 \pm .01}$$^{*}$ & $\mathbf{0.55 \pm .04}$ & $\mathbf{0.752 \pm .063}$ \\
+FC & 79.8k & Sch-400 & full & $0.361 \pm .093$ & $0.90 \pm .03$ & $0.53 \pm .04$ & $0.717 \pm .065$ \\
 \cmidrule(lr){1-8}
-F-BERT-8M (ours) & 8.1M & Sch-450 & full & $\mathbf{0.364 \pm .087}$ & $\mathbf{0.92 \pm .03}$$^{*}$ & $0.52 \pm .04$ & $0.671 \pm .014$ \\
-F-BERT-1M (ours) & 0.85M & Sch-450 & full & $\underline{0.325 \pm .092}$ & $0.88 \pm .03$ & $\underline{0.53 \pm .04}$ & $\underline{0.707 \pm .047}$ \\
-Brain-Semantoks & 63M & Sch-457 & full$^{\S}$ & $0.279 \pm .094$ & $\underline{0.90 \pm .03}$ & $\mathbf{0.54 \pm .04}$ & $\mathbf{0.737 \pm .033}$ \\
-BrainMass & 10.2M & Sch-100 & full & $0.303 \pm .105$ & $0.80 \pm .05$ & $0.50 \pm .04$ & $0.670 \pm .062$ \\
+F-BERT-8M (ours) & 8.1M & Sch-450 & full & $\mathbf{0.363 \pm .086}$ & $\mathbf{0.92 \pm .03}$ & $0.52 \pm .04$ & $\mathbf{0.702 \pm .038}$ \\
+F-BERT-1M (ours) & 0.85M & Sch-450 & full & $\underline{0.325 \pm .088}$ & $0.88 \pm .04$ & $\underline{0.53 \pm .03}$ & $0.663 \pm .046$ \\
+Brain-Semantoks & 63M & Sch-457 & full$^{\S}$ & $0.275 \pm .091$ & $\underline{0.90 \pm .03}$ & $\mathbf{0.54 \pm .04}$ & $0.654 \pm .072$ \\
+BrainMass & 10.2M & Sch-100 & full & $0.302 \pm .095$ & $0.80 \pm .04$ & $0.50 \pm .04$ & $\underline{0.688 \pm .028}$ \\
 \midrule
 \multicolumn{8}{l}{\emph{reads a window of the scan}} \\
-$\mathrm{FC}^{\alpha^{*}}$ (ours) & 101k & Sch-450 & 2.4m & $\mathbf{0.315 \pm .090}$$^{*}$ & $\mathbf{0.91 \pm .03}$$^{*}$ & $\mathbf{0.54 \pm .04}$$^{*}$ & $\mathbf{0.706 \pm .058}$ \\
-FC & 101k & Sch-450 & 2.4m & $0.165 \pm .090$ & $0.85 \pm .04$ & $0.52 \pm .04$ & $0.681 \pm .078$ \\
+$\mathrm{FC}^{\alpha^{*}}$ (ours) & 101k & Sch-450 & 2.4m & $\mathbf{0.312 \pm .100}$$^{*}$ & $\mathbf{0.91 \pm .03}$$^{*}$ & $\mathbf{0.54 \pm .04}$$^{*}$ & $\mathbf{0.725 \pm .075}$ \\
+FC & 101k & Sch-450 & 2.4m & $0.159 \pm .103$ & $0.84 \pm .04$ & $0.52 \pm .04$ & $0.723 \pm .070$ \\
 \cmidrule(lr){1-8}
-F-BERT-1M (ours) & 0.85M & Sch-450 & 2.4m & $0.293 \pm .090$ & $0.85 \pm .04$ & $\underline{0.51 \pm .03}$ & $0.595 \pm .039$ \\
-F-BERT-8M (ours) & 8.1M & Sch-450 & 2.4m & $\mathbf{0.302 \pm .090}$ & $\mathbf{0.87 \pm .03}$ & $\mathbf{0.52 \pm .04}$ & $\mathbf{0.683 \pm .077}$ \\
-Brain-Semantoks & 63M & Sch-457 & 2.7m & $\underline{0.294 \pm .093}$ & $\underline{0.87 \pm .04}$ & $0.49 \pm .03$ & $0.635 \pm .043$ \\
-BrainHarmonix & 88M & Sch-400 & 6.4m & $0.017 \pm .102$ & $0.59 \pm .05$ & $0.49 \pm .03$ & $0.428 \pm .046$ \\
-BrainLM-111M & 113M & A424 & 2.4m & $0.110 \pm .104$ & $0.68 \pm .05$ & $0.50 \pm .04$ & $\underline{0.660 \pm .037}$ \\
-Brain-JEPA & 86M & Sch-450 & 1.9m & $0.036 \pm .095$ & $0.56 \pm .06$ & $0.51 \pm .04$ & $0.560 \pm .037$ \\
-BrainLM-650M & 658M & A424 & 2.4m & $0.045 \pm .110$ & $0.54 \pm .06$ & $0.48 \pm .04$ & $0.657 \pm .117$ \\
+F-BERT-1M (ours) & 0.85M & Sch-450 & 2.4m & $0.290 \pm .097$ & $0.85 \pm .04$ & $0.51 \pm .04$ & $\mathbf{0.731 \pm .059}$ \\
+F-BERT-8M (ours) & 8.1M & Sch-450 & 2.4m & $\mathbf{0.301 \pm .093}$ & $0.87 \pm .03$ & $0.51 \pm .04$ & $\underline{0.705 \pm .043}$ \\
+Brain-Semantoks & 63M & Sch-457 & 2.7m & $\underline{0.292 \pm .092}$ & $0.87 \pm .04$ & $0.49 \pm .04$ & $0.652 \pm .069$ \\
+BrainHarmonix & 88M & Sch-400 & 5.9m & $0.157 \pm .101$ & $0.85 \pm .03$ & $0.55 \pm .04$ & $0.524 \pm .098$ \\
+BrainLM-111M & 113M & A424 & 2.4m & $0.077 \pm .103$ & $\mathbf{0.90 \pm .03}$ & $0.55 \pm .04$ & $0.517 \pm .128$ \\
+Brain-JEPA & 86M & Sch-450 & 5.8m & $0.149 \pm .099$ & $0.85 \pm .04$ & $\mathbf{0.57 \pm .04}$ & $0.499 \pm .069$ \\
+BrainLM-650M & 658M & A424 & 2.4m & $0.155 \pm .108$ & $\mathbf{0.90 \pm .03}$ & $0.55 \pm .04$ & $0.510 \pm .102$ \\

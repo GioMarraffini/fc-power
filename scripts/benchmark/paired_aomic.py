@@ -47,7 +47,8 @@ common = sorted(have_ts & set(tgt) & set(pt.index) & set.intersection(*[set(v) f
 print(f"[aomic] common cohort n={len(common)}", flush=True)
 y = np.array([tgt[s] for s in common]); groups = np.array(common)
 reps = {"FC": R.fc_features(common, 1.0), "FC^0.35": R.fc_features(common, 0.35)}
-for n in NAMES: reps[n] = np.stack([feats[n][s] for s in common])
+for n in NAMES:
+    if n in feats: reps[n] = np.stack([feats[n][s] for s in common])
 per, pooled = {}, {}
 for nm, X in reps.items():
     K = R.linkern(np.asarray(X, np.float32))

@@ -28,8 +28,8 @@ def svm_folds(K, yc, groups, reps=R.NREPS_CLF, folds=R.NFOLDS):
     return np.array(fold_auc), float(np.nanmean(pool_auc))
 
 fam = {str(r["participant_id"]).split(".")[0]: str(r["Family_ID"]) for _, r in pd.read_csv(f"{R.HCP}/family_ids.csv").iterrows()}
-enc = {nm: (k, p, ky) for nm, k, p, ky in R.ENCODERS if nm in NAMES}
-missing = set(NAMES) - set(enc); print("missing:", missing, flush=True)
+enc = {nm: (k, p, ky) for nm, k, p, ky in R.ENCODERS if nm in NAMES and os.path.exists(p)}
+print("no feature file:", sorted(set(NAMES) - set(enc)), flush=True)
 common = set(fam)
 for nm, (k, p, ky) in enc.items(): common &= set(R._subjects(k, p, ky))
 common = sorted(common); g = np.array([fam[s] for s in common])

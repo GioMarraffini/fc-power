@@ -43,7 +43,8 @@ sex = np.array([0 if str(pt.loc[s, "sex"]).startswith("m") else 1 for s in commo
 age4 = np.digitize(age, np.quantile(age, [0.25, 0.5, 0.75])); groups = np.array(common)
 print(f"[aomic] n={len(common)}", flush=True)
 reps = {"FC": R.fc_features(common, 1.0), "FC^0.35": R.fc_features(common, 0.35)}
-for n in NAMES: reps[n] = np.stack([feats[n][s] for s in common])
+for n in NAMES:
+    if n in feats: reps[n] = np.stack([feats[n][s] for s in common])
 out = {"n": len(common), "sex": {"per_fold": {}, "pooled": {}}, "age": {"per_fold": {}, "pooled": {}}}
 for nm, X in reps.items():
     K = R.linkern(np.asarray(X, np.float32))

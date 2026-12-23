@@ -1,0 +1,43 @@
+{
+ "hcp": {
+  "mean level, 450 parcels": {
+   "n": 955,
+   "dim": 450,
+   "composite_r_pool": 0.3621790417324241,
+   "composite_r_fold_std": 0.09088357304432103,
+   "sex_auc_pool": 0.9672394654074198,
+   "sex_auc_fold_std": 0.02005775828447787,
+   "age_auc_pool": 0.630116252009827,
+   "age_auc_fold_std": 0.0425420244056573
+  },
+  "mean level, 424 parcels": {
+   "n": 955,
+   "dim": 424,
+   "composite_r_pool": 0.3843152640546899,
+   "composite_r_fold_std": 0.0916431910280774,
+   "sex_auc_pool": 0.9650378390760042,
+   "sex_auc_fold_std": 0.01997823366705416,
+   "age_auc_pool": 0.6450894373636485,
+   "age_auc_fold_std": 0.04254793086610056
+  },
+  "mean level, 400 parcels": {
+   "n": 955,
+   "dim": 400,
+   "composite_r_pool": 0.3576700566556102,
+   "composite_r_fold_std": 0.09154984314899174,
+   "sex_auc_pool": 0.9670619433162713,
+   "sex_auc_fold_std": 0.019544542867676346,
+   "age_auc_pool": 0.5935390811346498,
+   "age_auc_fold_std": 0.04054101312170034
+  }
+ },
+ "corr": {
+  "mean level, 400 parcels": {
+   "idacc": 0.9258312020460358,
+   "idacc_std": 0.007550781403454968,
+   "n_scan": 782,
+   "n_subj": 391,
+   "dim": 400
+  }
+ }
+}

@@ -11,7 +11,9 @@ Brain-Semantoks & 63M & Sch-457 & full$^{\S}$ & $\mathbf{0.557 \pm .002}$ \\
 $\mathrm{FC}^{\alpha^{*}}$ (ours) & 101k & Sch-450 & 2.4m & $0.538 \pm .019$ \\
 FC & 101k & Sch-450 & 2.4m & $\mathbf{0.545 \pm .030}$ \\
 \cmidrule(lr){1-5}
-F-BERT-1M (ours) & 0.85M & Sch-450 & 2.4m & $\mathbf{0.574 \pm .003}$$^{*}$ \\
+F-BERT-1M (ours) & 0.85M & Sch-450 & 2.4m & $\mathbf{0.574 \pm .003}$ \\
 F-BERT-8M (ours) & 8.1M & Sch-450 & 2.4m & $\underline{0.557 \pm .021}$ \\
 Brain-Semantoks & 63M & Sch-457 & 2.7m & $0.537 \pm .013$ \\
-Brain-JEPA & 86M & Sch-450 & 1.9m & $0.508 \pm .018$ \\
+BrainLM-111M & 113M & A424 & 2.4m & $0.555 \pm .018$ \\
+Brain-JEPA & 86M & Sch-450 & 5.8m & $0.497 \pm .049$ \\
+BrainLM-650M & 658M & A424 & 2.4m & $0.461 \pm .036$ \\
