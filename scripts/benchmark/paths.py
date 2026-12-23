@@ -15,6 +15,8 @@ Everything under `FCPOWER_DATA` (see README, "Data layout"):
   bench/abide/         labels_chunk*.csv
   bench/adhd/          labels.csv
   bench/corr/          *_timeseries.pt
+  native/hcp/          BrainLM, Brain-JEPA and BrainHarmonix features computed from the
+                       inputs their released code prepares (scripts/benchmark/native/)
 
 Results go to results/benchmark/ in the repository.
 """
@@ -27,6 +29,7 @@ HCP = f"{DATA}/hcp_cognition"
 AOMIC = f"{DATA}/aomic_cognition"
 BENCH = f"{DATA}/bench"
 FMF = f"{BENCH}/fm_features"
+NATIVE = f"{DATA}/native"
 DEMO = f"{HCP}/demographics.csv"
 
 REPO = Path(__file__).resolve().parents[2]

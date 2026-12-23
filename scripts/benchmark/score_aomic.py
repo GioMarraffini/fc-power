@@ -15,7 +15,7 @@ import numpy as np, pandas as pd
 from sklearn.svm import SVC
 from sklearn.metrics import roc_auc_score, balanced_accuracy_score
 
-from paths import AOMIC, FMF, RESULTS
+from paths import AOMIC, FMF, NATIVE, RESULTS
 
 A = TS = AOMIC
 PART = f"{AOMIC}/participants.tsv"
@@ -25,10 +25,10 @@ RIDGES = (1e-2, 1e-1, 1, 10, 100)
 SQRT2 = np.sqrt(2.0)
 
 FM = [("BrainMass", f"{A}/brainmass_features.npz", "representations"),
-      ("BrainLM-111M", f"{A}/brainlm_111M_features.npz", "cls_embeddings"),
-      ("BrainLM-650M", f"{A}/brainlm_650M_features.npz", "cls_embeddings"),
-      ("Brain-JEPA", f"{A}/brainjepa_features.npz", "pooled_embeddings"),
-      ("BrainHarmonix", f"{FMF}/aomic_brainharmonix.npz", "pooled_embeddings"),
+      ("BrainLM-111M", f"{NATIVE}/cohorts/aomic/fm/aomic_brainlm_native.npz", "pooled_embeddings"),
+      ("BrainLM-650M", f"{NATIVE}/cohorts/aomic/fm/aomic_brainlm650_native.npz", "pooled_embeddings"),
+      ("Brain-JEPA", f"{NATIVE}/cohorts/aomic/fm/aomic_brainjepa_native.npz", "pooled_embeddings"),
+      ("BrainHarmonix", f"{NATIVE}/cohorts/aomic/fm/aomic_brainharmonix_native.npz", "pooled_embeddings"),
       ("Brain-Semantoks", f"{FMF}/aomic_semantoks.npz", "pooled_embeddings"),
       ("CKA-small", f"{FMF}/aomic_ckasmall.npz", "pooled_embeddings"),
       ("KL-small", f"{FMF}/aomic_klsmall.npz", "pooled_embeddings"),

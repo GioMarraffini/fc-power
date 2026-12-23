@@ -204,6 +204,36 @@ An encoder emitting one row per window must be pooled to one row per subject
 first; pool by subject and never by the fold-grouping column, since grouping by
 family averages siblings together and inflates every score.
 
+### Published encoders: inputs and weights
+
+BrainLM, Brain-JEPA and BrainHarmonix were pretrained on region series that keep
+each region's mean BOLD level and are rescaled across subjects, not z-scored per
+recording. Their rows are therefore computed from inputs prepared as their released
+code prepares them, by `scripts/benchmark/native/` (paths in
+`scripts/benchmark/native/paths.py`):
+
+* `native_parcellate.py` (HCP-YA) and `native_cohort_parcellate.py` (AOMIC, ABIDE-I,
+  ADHD-200, CoRR) extract region means with no detrending, filtering or
+  standardisation, on the four atlases the models need.
+* `native_encode.py` (BrainLM, Brain-JEPA) and `native_harmonix.py` (BrainHarmonix)
+  embed HCP-YA; `native_cohort_encode.py` the other cohorts. Brain-JEPA: Tian-S3
+  regions first, then Schaefer-400 in 17-network order, robust scaling by the
+  across-subject median and IQR of each region's temporal mean, 160 frames at stride
+  3. BrainLM: A424 regions sorted by y coordinate, robust scaling, division by
+  5.6430855, CLS token. BrainHarmonix: Schaefer-400 in 17-network order, the same
+  robust scaling, patch length round(48 * 0.735 / TR).
+* BrainLM's checkpoint tensors are written into the model and compared one by one
+  with `pytorch_model.bin`: under recent `transformers`, `from_pretrained` on its
+  custom class returns a re-initialised network without a warning. Brain-JEPA's
+  encoder is checked against the released `vision_transformer.py` on the same input.
+* `native_labelfree_std.py` checks the convention without labels (BrainLM's masked
+  reconstruction, Brain-JEPA's own pretraining loss); `native_probe_paired.py` scores
+  every variant on the folds of `score_hcp.py` with paired tests.
+
+BrainMass (a correlation matrix), Brain-Semantoks (pretrained on per-region z-scored
+series) and F-BERT (pretrained and evaluated on per-recording z-scored series) are
+fed the convention they were trained on, and every checkpoint tensor loads.
+
 ### Choosing the exponent without cross-validation
 
 `scripts/alpha_criteria.py` scores the exponent grid by two criteria that never
@@ -415,6 +445,7 @@ scripts/table_matched.py        matched-eigenvector table
 scripts/table_screen.py         transform screen tables (screen_transforms.py, screen_nb_folds.py compute them)
 scripts/table_bench.py          Table 3 family, rendered from results/benchmark
 scripts/benchmark/              the Table 3 pipeline: score_*.py, paired_*.py, curves*.py, grid_*.py, paths.py
+scripts/benchmark/native/       inputs and embeddings of BrainLM, Brain-JEPA, BrainHarmonix as their released code prepares them; the mean-level control
 scripts/table_grid.py           duration x subjects grids
 scripts/table_pretrain.py       pretraining ablation tables
 scripts/alpha_criteria.py, alpha_optimum.py   the exponent without cross-validation

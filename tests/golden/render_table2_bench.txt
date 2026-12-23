@@ -4,18 +4,18 @@ $\mathrm{FC}^{\alpha^{*}}$ (ours) & 79.8k & Sch-400 & 57.6m & $\mathbf{0.642 \pm
 FC & 79.8k & Sch-400 & 57.6m & $0.559 \pm .083$ & $0.97 \pm .01$ & $0.62 \pm .03$ & $0.762 \pm .010$ \\
 \cmidrule(lr){1-8}
 F-BERT-8M (ours) & 8.1M & Sch-450 & 57.6m & $\mathbf{0.502 \pm .083}$$^{*}$ & $\mathbf{0.96 \pm .02}$ & $\mathbf{0.61 \pm .03}$ & $\mathbf{0.841 \pm .009}$$^{*}$ \\
-F-BERT-1M (ours) & 0.85M & Sch-450 & 57.6m & $\underline{0.488 \pm .090}$$^{*}$ & $0.94 \pm .02$ & $\underline{0.61 \pm .04}$ & $\underline{0.670 \pm .012}$$^{*}$ \\
-Brain-Semantoks & 63M & Sch-457 & 57.6m$^{\S}$ & $0.441 \pm .095$ & $\underline{0.96 \pm .02}$ & $0.59 \pm .04$ & $0.624 \pm .013$ \\
+F-BERT-1M (ours) & 0.85M & Sch-450 & 57.6m & $\underline{0.488 \pm .090}$$^{*}$ & $\underline{0.94 \pm .02}$ & $\mathbf{0.61 \pm .04}$ & $\underline{0.670 \pm .012}$$^{*}$ \\
+Brain-Semantoks & 63M & Sch-457 & 57.6m$^{\S}$ & $0.441 \pm .095$ & $\mathbf{0.96 \pm .02}$ & $\underline{0.59 \pm .04}$ & $0.624 \pm .013$ \\
 BrainMass & 10.2M & Sch-100 & 57.6m & $0.423 \pm .094$ & $0.93 \pm .02$ & $0.57 \pm .04$ & $0.375 \pm .012$ \\
 \midrule
 \multicolumn{8}{l}{\emph{reads a window of the scan}} \\
 $\mathrm{FC}^{\alpha^{*}}$ (ours) & 101k & Sch-450 & 2.4m & $\mathbf{0.460 \pm .101}$$^{*}$ & $\mathbf{0.91 \pm .03}$$^{*}$ & $\mathbf{0.55 \pm .04}$$^{*}$ & $\mathbf{0.863 \pm .009}$$^{*}$ \\
 FC & 101k & Sch-450 & 2.4m & $0.359 \pm .103$ & $0.85 \pm .04$ & $0.52 \pm .04$ & $0.569 \pm .012$ \\
 \cmidrule(lr){1-8}
-F-BERT-1M (ours) & 0.85M & Sch-450 & 2.4m & $\mathbf{0.418 \pm .100}$$^{*}$ & $0.86 \pm .04$ & $\underline{0.57 \pm .04}$ & $0.513 \pm .013$ \\
-F-BERT-8M (ours) & 8.1M & Sch-450 & 2.4m & $\underline{0.412 \pm .100}$ & $\underline{0.87 \pm .04}$ & $0.56 \pm .04$ & $\mathbf{0.705 \pm .012}$$^{*}$ \\
+F-BERT-1M (ours) & 0.85M & Sch-450 & 2.4m & $\mathbf{0.418 \pm .100}$ & $0.86 \pm .04$ & $\mathbf{0.57 \pm .04}$ & $0.513 \pm .013$ \\
+F-BERT-8M (ours) & 8.1M & Sch-450 & 2.4m & $\underline{0.412 \pm .100}$ & $0.87 \pm .04$ & $0.56 \pm .04$ & $\mathbf{0.705 \pm .012}$$^{*}$ \\
 Brain-Semantoks & 63M & Sch-457 & 2.7m & $0.368 \pm .103$ & $\mathbf{0.91 \pm .03}$ & $\mathbf{0.57 \pm .04}$ & $\underline{0.527 \pm .013}$ \\
-BrainHarmonix & 88M & Sch-400 & 6.4m & $0.202 \pm .103$ & $0.59 \pm .07$ & $0.56 \pm .04$ & $0.026 \pm .004$ \\
-BrainLM-111M & 113M & A424 & 2.4m & $0.023 \pm .093$ & $0.64 \pm .05$ & $0.50 \pm .04$ & $0.009 \pm .002$ \\
-Brain-JEPA & 86M & Sch-450 & 1.9m & $-0.003 \pm .099$ & $0.54 \pm .06$ & $0.47 \pm .04$ & $0.015 \pm .003$ \\
-BrainLM-650M & 658M & A424 & 2.4m & $-0.007 \pm .098$ & $0.63 \pm .05$ & $0.52 \pm .04$ & $0.013 \pm .003$ \\
+BrainHarmonix & 88M & Sch-400 & 5.9m & $0.234 \pm .093$ & $0.85 \pm .04$ & $0.56 \pm .04$ & $0.826 \pm .010$$^{\dagger}$ \\
+BrainLM-111M & 113M & A424 & 2.4m & $0.324 \pm .095$ & $0.90 \pm .03$ & $\mathbf{0.57 \pm .04}$ & $0.863 \pm .010$$^{\dagger}$ \\
+Brain-JEPA & 86M & Sch-450 & 5.8m & $0.310 \pm .090$ & $\mathbf{0.91 \pm .03}$ & $0.56 \pm .05$ & $0.882 \pm .009$$^{\dagger}$ \\
+BrainLM-650M & 658M & A424 & 2.4m & $0.386 \pm .093$ & $0.90 \pm .03$ & $0.56 \pm .04$ & $0.839 \pm .010$$^{\dagger}$ \\

@@ -7,7 +7,7 @@ import score_adhd as R
 from paths import VERIFY
 from paired import nb_tests, dump
 OUT = f"{VERIFY}/paired_adhd.json"
-NAMES = ["FC^0.35", "FC", "CKA-small", "CKA-big", "Brain-Semantoks", "Brain-JEPA", "FC-144s", "FC^0.35-144s", "CKA-small-144s", "CKA-big-144s", "Brain-Semantoks-160s"]
+NAMES = ["FC^0.35", "FC", "CKA-small", "CKA-big", "Brain-Semantoks", "Brain-JEPA", "BrainLM-111M", "BrainLM-650M", "FC-144s", "FC^0.35-144s", "CKA-small-144s", "CKA-big-144s", "Brain-Semantoks-160s"]
 
 def clf_folds(K, y, site, reps=R.NREPS, folds=R.NFOLDS):
     f_auc = []

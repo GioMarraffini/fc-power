@@ -7,7 +7,7 @@ at Schaefer-400, as in the paper. Writes results/benchmark/corr.json.
 from __future__ import annotations
 import sys, os, glob, json, time
 import numpy as np, torch
-from paths import BENCH, FMF, RESULTS
+from paths import BENCH, FMF, NATIVE, RESULTS
 
 CORR = f"{BENCH}/corr"
 FMDIR = FMF
@@ -86,11 +86,11 @@ def main():
     ids = np.array(ids); subs = np.array([subj_of(x) for x in ids])
     reps = {"FC^0.35": np.stack(fcp), "FC": np.stack(fcraw)}
 
-    for name, fn in [("Brain-JEPA", "corr_brainjepa.npz"),
+    for name, fn in [("Brain-JEPA", f"{NATIVE}/cohorts/corr/fm/corr_brainjepa_native.npz"),
                      ("BrainMass", "corr_brainmass.npz"),
-                     ("BrainLM-111M", "corr_brainlm.npz"),
-                     ("BrainLM-650M", "corr_brainlm650.npz"),
-                     ("BrainHarmonix", "corr_brainharmonix.npz"),
+                     ("BrainLM-111M", f"{NATIVE}/cohorts/corr/fm/corr_brainlm_native.npz"),
+                     ("BrainLM-650M", f"{NATIVE}/cohorts/corr/fm/corr_brainlm650_native.npz"),
+                     ("BrainHarmonix", f"{NATIVE}/cohorts/corr/fm/corr_brainharmonix_native.npz"),
                      ("Brain-Semantoks", "corr_semantoks.npz"),
                      ("CKA-small", "corr_ckasmall.npz"),
                      ("KL-small", "corr_klsmall.npz"),
@@ -100,7 +100,7 @@ def main():
                      ("FC^0.35-144s", "corr_fcp035144s.npz"),
                      ("CKA-small-144s", "corr_ckasmall144s.npz"),
                      ("CKA-big-144s", "corr_ckabig144s.npz")]:
-        p = f"{FMDIR}/{fn}"
+        p = fn if fn.startswith(NATIVE) or os.path.isabs(fn) else f"{FMDIR}/{fn}"
         if not os.path.exists(p): continue
         d = np.load(p, allow_pickle=True)
         sid = np.concatenate([d["train_subjects"], d["test_subjects"]]).astype(str)
