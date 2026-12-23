@@ -94,8 +94,9 @@ python -m venv .venv && . .venv/bin/activate
 pip install -e .
 ```
 
-Requires numpy, pandas, scikit-learn and torch. No GPU: every table in this
-repo is CPU-only.
+Installs numpy, pandas, scikit-learn, scipy, torch, matplotlib, nibabel and zarr
+(`pyproject.toml`); the download examples also need `huggingface_hub`. No GPU: every
+table in this repo is CPU-only.
 
 ```bash
 make check              # load the two released encoders (committed in release/checkpoints/)
@@ -178,9 +179,9 @@ $FCPOWER_DATA/
     parcellated/schaefer{100,200,300,400}/{train,test}/<subject>_schaefer<N>.npy
 ```
 
-### Encoder features (Table 2 family)
+### Encoder features (Table 3 family)
 
-The Table 2 pipeline scores representations that other models produced, so it
+The Table 3 pipeline scores representations that other models produced, so it
 reads one file per encoder and dataset rather than recomputing them.
 `scripts/benchmark/paths.py` lists the layout:
 
@@ -243,9 +244,11 @@ is real and not sampling noise.
 ### Pretraining
 
 The two released encoders are committed in `release/checkpoints/`. The pretraining
-corpus (26 GB, 162 OpenNeuro datasets, parcellated) is published on Hugging Face after
-the review period; until then the pretraining commands below cannot be run, every table,
-figure and probe can.
+corpus (26 GB, 162 OpenNeuro datasets, parcellated) is published on Hugging Face as
+[Marraffini-Giovanni/fbert-corpus](https://huggingface.co/datasets/Marraffini-Giovanni/fbert-corpus);
+after copying `.env.example` to `.env`, `CORPUS=1 make fetch` downloads it into
+`release/corpus/`, which the pretraining commands below read. Every table, figure and
+probe runs without it.
 
 `scripts/pretrain.py` is the training loop behind the released encoders. It
 reads the corpus in `release/corpus/` through `fcpower/corpus.py`
@@ -379,7 +382,7 @@ subject's FC matrix of HCP-YA; it is built by `figures/dump_spectra.py` from the
 HCP timeseries and is not distributed. `make_fig1.py` falls back to the cohort-mean
 spectrum `figures/lam_hcp_955.npy` when it is absent.
 
-Figures are written to `figures/out/`. The Table 2 scripts run one encoder or
+Figures are written to `figures/out/`. The Table 3 scripts run one encoder or
 one cohort per process:
 
 ```bash
@@ -410,8 +413,8 @@ fcpower/corpus.py       the pretraining corpus and its one-window-per-recording 
 scripts/table1.py               Table 1 end to end; table1_extra.py adds a row for any parcellation
 scripts/table_matched.py        matched-eigenvector table
 scripts/table_screen.py         transform screen tables (screen_transforms.py, screen_nb_folds.py compute them)
-scripts/table_bench.py          Table 2 family, rendered from results/benchmark
-scripts/benchmark/              the Table 2 pipeline: score_*.py, paired_*.py, curves*.py, grid_*.py, paths.py
+scripts/table_bench.py          Table 3 family, rendered from results/benchmark
+scripts/benchmark/              the Table 3 pipeline: score_*.py, paired_*.py, curves*.py, grid_*.py, paths.py
 scripts/table_grid.py           duration x subjects grids
 scripts/table_pretrain.py       pretraining ablation tables
 scripts/alpha_criteria.py, alpha_optimum.py   the exponent without cross-validation
@@ -425,6 +428,6 @@ scripts/reorder_atlas.py        permute parcels between atlas orderings
 configs/                        run configs of the four pretraining runs, subject-set checksums
 figures/                        figure scripts, their data, and the scripts that produce that data
 results/, results939/           committed results, one JSON per cell or run
-release/                        checkpoints and corpus (not tracked; see release/README.md)
+release/                        the two checkpoints (tracked) and the corpus (downloaded, not tracked); see release/README.md
 tests/                          smoke tests and the golden references
 ```
