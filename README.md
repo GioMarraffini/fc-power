@@ -1,4 +1,79 @@
-# FC^alpha: reproducing the tables
+# Flattening the Connectome Spectrum
+
+Code, encoders and results of the paper **Flattening the Connectome Spectrum: A Spectral
+Filter for FC Induces a Pretraining Target for fMRI Encoders** (ICLR 2027).
+
+Giovanni Marraffini, Victoria Shevchenko, Carlo Alberto Barbano, Demian Wassermann
+
+[Paper (arXiv:2609.37642)](https://arxiv.org/abs/2609.37642) ·
+[OpenReview](https://openreview.net/forum?id=AzKzbKycKI) ·
+[F-BERT-1M](https://huggingface.co/Marraffini-Giovanni/fbert-1m) ·
+[F-BERT-8M](https://huggingface.co/Marraffini-Giovanni/fbert-8m) ·
+[Pretraining corpus](https://huggingface.co/datasets/Marraffini-Giovanni/fbert-corpus)
+
+![Eigenvalue spectrum of functional connectivity before and after the transform](docs/fig1_power_map.png)
+
+*The eigenvalues of each subject's functional connectivity (FC) matrix are raised to an
+exponent alpha = 0.35. (a) Mean spectrum of 955 HCP-YA subjects before (red) and after
+(blue). (b) Distribution of the eigenvalues at each exponent.*
+
+A few eigenvectors of a subject's FC matrix carry almost all the weight that kernel ridge
+regression uses. Raising the eigenvalues to the power 0.35 rebalances them, with one
+eigendecomposition per subject and no fitted parameter. On the HCP-YA cognitive composite
+at Schaefer-400 the prediction goes from r = 0.543 ± 0.083 with raw FC to 0.627 ± 0.080
+(`python scripts/table1.py --render`). The same matrix is the pretraining target of
+F-BERT, a small encoder of fMRI timeseries released at 1M and 8M parameters.
+
+## Use the transform
+
+```python
+import numpy as np
+from fcpower.spectrum import connectome
+
+ts = np.load("subject_timeseries.npy")       # (regions, volumes)
+lam, V = connectome(ts)                      # eigenvalues and eigenvectors of the shrunk FC matrix
+fc_alpha = (V * lam.pow(0.35)) @ V.T         # the recalibrated connectome
+```
+
+## Use the encoders
+
+```python
+import torch
+from huggingface_hub import hf_hub_download
+from fcpower.encoder import load_checkpoint
+
+model = load_checkpoint(hf_hub_download("Marraffini-Giovanni/fbert-1m", "fbert_1m.pth"))
+x = torch.randn(2, 450, 80)                  # (batch, regions, timepoints), z-scored per region
+with torch.no_grad():
+    embeddings = model(x)                    # (2, 128)
+```
+
+Both checkpoints are also committed in `release/checkpoints/`; `release/README.md`
+describes them and the corpus. The encoders were pretrained on a preliminary subset of
+[Open-fMIND](https://huggingface.co/datasets/cbarbano/open-fmind) (Barbano, Marraffini and
+Wassermann, 2026, [arXiv:2611.21215](https://arxiv.org/abs/2611.21215)), which is now public.
+
+## Citation
+
+```bibtex
+@inproceedings{marraffini2027flattening,
+  title     = {Flattening the Connectome Spectrum: A Spectral Filter for {FC} Induces a Pretraining Target for {fMRI} Encoders},
+  author    = {Marraffini, Giovanni and Shevchenko, Victoria and Barbano, Carlo Alberto and Wassermann, Demian},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=AzKzbKycKI},
+  eprint    = {2609.37642},
+  archivePrefix = {arXiv}
+}
+```
+
+## Licences
+
+The code is under the MIT licence (`LICENSE`). The encoder weights are released for
+non-commercial use (CC BY-NC 4.0). Each dataset of the pretraining corpus keeps its own
+OpenNeuro licence (`release/LICENSES.md`).
+
+## Reproducing the tables
 
 Reference implementation and reproduction scripts for the two contributions of
 the paper: the power-filtered connectome `FC^alpha = V diag(lambda^alpha) V^T`
@@ -24,7 +99,7 @@ repo is CPU-only.
 
 ```bash
 make check              # load the two released encoders (committed in release/checkpoints/)
-CORPUS=1 make fetch     # the 26 GB pretraining corpus into release/corpus/, once published (see .env.example)
+CORPUS=1 make fetch     # the 26 GB pretraining corpus into release/corpus/ (see .env.example)
 ```
 
 ## The readout

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, the encoders or the corpus, please cite the paper."
+title: "fc-power: Flattening the Connectome Spectrum"
+repository-code: "https://github.com/GioMarraffini/fc-power"
+license: MIT
+authors:
+  - family-names: Marraffini
+    given-names: Giovanni
+  - family-names: Shevchenko
+    given-names: Victoria
+  - family-names: Barbano
+    given-names: Carlo Alberto
+  - family-names: Wassermann
+    given-names: Demian
+preferred-citation:
+  type: conference-paper
+  title: "Flattening the Connectome Spectrum: A Spectral Filter for FC Induces a Pretraining Target for fMRI Encoders"
+  authors:
+    - family-names: Marraffini
+      given-names: Giovanni
+    - family-names: Shevchenko
+      given-names: Victoria
+    - family-names: Barbano
+      given-names: Carlo Alberto
+    - family-names: Wassermann
+      given-names: Demian
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://openreview.net/forum?id=AzKzbKycKI"
+  identifiers:
+    - type: other
+      value: "arXiv:2609.37642"
