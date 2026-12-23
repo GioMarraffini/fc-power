@@ -1,0 +1,121 @@
+[
+ {
+  "arm": "paper_stored",
+  "loss": 0.10187420099973679,
+  "mismatch": 0.17784675896167756,
+  "explained": 0.4271798845561833,
+  "target_sd_across_subjects": 0.44330445170402527
+ },
+ {
+  "arm": "zbp-paper-consec",
+  "loss": 0.10209490701556206,
+  "mismatch": 0.18107982873916625,
+  "explained": 0.43618840526614844,
+  "target_sd_across_subjects": 0.45001075088977815
+ },
+ {
+  "arm": "zbp-paper-stride3",
+  "loss": 0.04518421664834023,
+  "mismatch": 0.06614255279302597,
+  "explained": 0.3168661513605139,
+  "target_sd_across_subjects": 0.21779741376638412
+ },
+ {
+  "arm": "robust-paper-consec",
+  "loss": 0.14652793020009994,
+  "mismatch": 0.2767720261216164,
+  "explained": 0.4705825864940768,
+  "target_sd_across_subjects": 0.569421933889389
+ },
+ {
+  "arm": "robust-paper-stride3",
+  "loss": 0.1465037842094898,
+  "mismatch": 0.27668143570423126,
+  "explained": 0.47049651583382557,
+  "target_sd_across_subjects": 0.5692459815740585
+ },
+ {
+  "arm": "robust_gz-paper-consec",
+  "loss": 0.1801225635409355,
+  "mismatch": 0.3111490365862846,
+  "explained": 0.42110518638554173,
+  "target_sd_across_subjects": 0.6024713599681855
+ },
+ {
+  "arm": "robust_gz-paper-stride3",
+  "loss": 0.1801490381360054,
+  "mismatch": 0.3109732174873352,
+  "explained": 0.4206927542133361,
+  "target_sd_across_subjects": 0.6023355042934417
+ },
+ {
+  "arm": "gz-paper-consec",
+  "loss": 0.20245214104652404,
+  "mismatch": 0.2374107736349106,
+  "explained": 0.14724956265946798,
+  "target_sd_across_subjects": 0.34862248301506044
+ },
+ {
+  "arm": "gz-paper-stride3",
+  "loss": 0.20238752096891402,
+  "mismatch": 0.23728280574083327,
+  "explained": 0.14706200334647435,
+  "target_sd_across_subjects": 0.3483638745546341
+ },
+ {
+  "arm": "zbp-native-consec",
+  "loss": 0.0955712927877903,
+  "mismatch": 0.18322021409869194,
+  "explained": 0.4783801926117681,
+  "target_sd_across_subjects": 0.4498514264822006
+ },
+ {
+  "arm": "zbp-native-stride3",
+  "loss": 0.0448314868658781,
+  "mismatch": 0.0655395109206438,
+  "explained": 0.3159624440871901,
+  "target_sd_across_subjects": 0.21633699417114258
+ },
+ {
+  "arm": "robust-native-consec",
+  "loss": 0.1045042222738266,
+  "mismatch": 0.3116829639673233,
+  "explained": 0.6647098675409711,
+  "target_sd_across_subjects": 0.6007490932941437
+ },
+ {
+  "arm": "robust-native-stride3",
+  "loss": 0.10445217475295067,
+  "mismatch": 0.3116590702533722,
+  "explained": 0.6648511635870784,
+  "target_sd_across_subjects": 0.6006546068191528
+ },
+ {
+  "arm": "robust_gz-native-consec",
+  "loss": 0.12916126549243928,
+  "mismatch": 0.35138992428779603,
+  "explained": 0.6324275212095911,
+  "target_sd_across_subjects": 0.6413180589675903
+ },
+ {
+  "arm": "robust_gz-native-stride3",
+  "loss": 0.12916961833834648,
+  "mismatch": 0.3513026839494705,
+  "explained": 0.6323124637529796,
+  "target_sd_across_subjects": 0.6412518036365509
+ },
+ {
+  "arm": "gz-native-consec",
+  "loss": 0.12920849978923798,
+  "mismatch": 0.19700485080480576,
+  "explained": 0.34413544000873886,
+  "target_sd_across_subjects": 0.37239586412906645
+ },
+ {
+  "arm": "gz-native-stride3",
+  "loss": 0.12912126541137695,
+  "mismatch": 0.19693092226982117,
+  "explained": 0.3443321956596339,
+  "target_sd_across_subjects": 0.3723413819074631
+ }
+]
