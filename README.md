@@ -1,4 +1,79 @@
-# FC^alpha: reproducing the tables
+# Flattening the Connectome Spectrum
+
+Code, encoders and results of the paper **Flattening the Connectome Spectrum: A Spectral
+Filter for FC Induces a Pretraining Target for fMRI Encoders** (ICLR 2027).
+
+Giovanni Marraffini, Victoria Shevchenko, Carlo Alberto Barbano, Demian Wassermann
+
+[Paper (arXiv:2609.37642)](https://arxiv.org/abs/2609.37642) ·
+[OpenReview](https://openreview.net/forum?id=AzKzbKycKI) ·
+[F-BERT-1M](https://huggingface.co/Marraffini-Giovanni/fbert-1m) ·
+[F-BERT-8M](https://huggingface.co/Marraffini-Giovanni/fbert-8m) ·
+[Pretraining corpus](https://huggingface.co/datasets/Marraffini-Giovanni/fbert-corpus)
+
+![Eigenvalue spectrum of functional connectivity before and after the transform](docs/fig1_power_map.png)
+
+*The eigenvalues of each subject's functional connectivity (FC) matrix are raised to an
+exponent alpha = 0.35. (a) Mean spectrum of 955 HCP-YA subjects before (red) and after
+(blue). (b) Distribution of the eigenvalues at each exponent.*
+
+A few eigenvectors of a subject's FC matrix carry almost all the weight that kernel ridge
+regression uses. Raising the eigenvalues to the power 0.35 rebalances them, with one
+eigendecomposition per subject and no fitted parameter. On the HCP-YA cognitive composite
+at Schaefer-400 the prediction goes from r = 0.543 ± 0.083 with raw FC to 0.627 ± 0.080
+(`python scripts/table1.py --render`). The same matrix is the pretraining target of
+F-BERT, a small encoder of fMRI timeseries released at 1M and 8M parameters.
+
+## Use the transform
+
+```python
+import numpy as np
+from fcpower.spectrum import connectome
+
+ts = np.load("subject_timeseries.npy")       # (regions, volumes)
+lam, V = connectome(ts)                      # eigenvalues and eigenvectors of the shrunk FC matrix
+fc_alpha = (V * lam.pow(0.35)) @ V.T         # the recalibrated connectome
+```
+
+## Use the encoders
+
+```python
+import torch
+from huggingface_hub import hf_hub_download
+from fcpower.encoder import load_checkpoint
+
+model = load_checkpoint(hf_hub_download("Marraffini-Giovanni/fbert-1m", "fbert_1m.pth"))
+x = torch.randn(2, 450, 80)                  # (batch, regions, timepoints), z-scored per region
+with torch.no_grad():
+    embeddings = model(x)                    # (2, 128)
+```
+
+Both checkpoints are also committed in `release/checkpoints/`; `release/README.md`
+describes them and the corpus. The encoders were pretrained on a preliminary subset of
+[Open-fMIND](https://huggingface.co/datasets/cbarbano/open-fmind) (Barbano, Marraffini and
+Wassermann, 2026, [arXiv:2611.21215](https://arxiv.org/abs/2611.21215)), which is now public.
+
+## Citation
+
+```bibtex
+@inproceedings{marraffini2027flattening,
+  title     = {Flattening the Connectome Spectrum: A Spectral Filter for {FC} Induces a Pretraining Target for {fMRI} Encoders},
+  author    = {Marraffini, Giovanni and Shevchenko, Victoria and Barbano, Carlo Alberto and Wassermann, Demian},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=AzKzbKycKI},
+  eprint    = {2609.37642},
+  archivePrefix = {arXiv}
+}
+```
+
+## Licences
+
+The code is under the MIT licence (`LICENSE`). The encoder weights are released for
+non-commercial use (CC BY-NC 4.0). Each dataset of the pretraining corpus keeps its own
+OpenNeuro licence (`release/LICENSES.md`).
+
+## Reproducing the tables
 
 Reference implementation and reproduction scripts for the two contributions of
 the paper: the power-filtered connectome `FC^alpha = V diag(lambda^alpha) V^T`
@@ -19,12 +94,13 @@ python -m venv .venv && . .venv/bin/activate
 pip install -e .
 ```
 
-Requires numpy, pandas, scikit-learn and torch. No GPU: every table in this
-repo is CPU-only.
+Installs numpy, pandas, scikit-learn, scipy, torch, matplotlib, nibabel and zarr
+(`pyproject.toml`); the download examples also need `huggingface_hub`. No GPU: every
+table in this repo is CPU-only.
 
 ```bash
 make check              # load the two released encoders (committed in release/checkpoints/)
-CORPUS=1 make fetch     # the 26 GB pretraining corpus into release/corpus/, once published (see .env.example)
+CORPUS=1 make fetch     # the 26 GB pretraining corpus into release/corpus/ (see .env.example)
 ```
 
 ## The readout
@@ -103,9 +179,9 @@ $FCPOWER_DATA/
     parcellated/schaefer{100,200,300,400}/{train,test}/<subject>_schaefer<N>.npy
 ```
 
-### Encoder features (Table 2 family)
+### Encoder features (Table 3 family)
 
-The Table 2 pipeline scores representations that other models produced, so it
+The Table 3 pipeline scores representations that other models produced, so it
 reads one file per encoder and dataset rather than recomputing them.
 `scripts/benchmark/paths.py` lists the layout:
 
@@ -198,9 +274,11 @@ is real and not sampling noise.
 ### Pretraining
 
 The two released encoders are committed in `release/checkpoints/`. The pretraining
-corpus (26 GB, 162 OpenNeuro datasets, parcellated) is published on Hugging Face after
-the review period; until then the pretraining commands below cannot be run, every table,
-figure and probe can.
+corpus (26 GB, 162 OpenNeuro datasets, parcellated) is published on Hugging Face as
+[Marraffini-Giovanni/fbert-corpus](https://huggingface.co/datasets/Marraffini-Giovanni/fbert-corpus);
+after copying `.env.example` to `.env`, `CORPUS=1 make fetch` downloads it into
+`release/corpus/`, which the pretraining commands below read. Every table, figure and
+probe runs without it.
 
 `scripts/pretrain.py` is the training loop behind the released encoders. It
 reads the corpus in `release/corpus/` through `fcpower/corpus.py`
@@ -334,7 +412,7 @@ subject's FC matrix of HCP-YA; it is built by `figures/dump_spectra.py` from the
 HCP timeseries and is not distributed. `make_fig1.py` falls back to the cohort-mean
 spectrum `figures/lam_hcp_955.npy` when it is absent.
 
-Figures are written to `figures/out/`. The Table 2 scripts run one encoder or
+Figures are written to `figures/out/`. The Table 3 scripts run one encoder or
 one cohort per process:
 
 ```bash
@@ -365,9 +443,9 @@ fcpower/corpus.py       the pretraining corpus and its one-window-per-recording 
 scripts/table1.py               Table 1 end to end; table1_extra.py adds a row for any parcellation
 scripts/table_matched.py        matched-eigenvector table
 scripts/table_screen.py         transform screen tables (screen_transforms.py, screen_nb_folds.py compute them)
-scripts/table_bench.py          Table 2 family, rendered from results/benchmark
-scripts/benchmark/              the Table 2 pipeline: score_*.py, paired_*.py, curves*.py, grid_*.py, paths.py
-scripts/benchmark/native/       inputs and embeddings of BrainLM, Brain-JEPA, BrainHarmonix as their released code prepares them
+scripts/table_bench.py          Table 3 family, rendered from results/benchmark
+scripts/benchmark/              the Table 3 pipeline: score_*.py, paired_*.py, curves*.py, grid_*.py, paths.py
+scripts/benchmark/native/       inputs and embeddings of BrainLM, Brain-JEPA, BrainHarmonix as their released code prepares them; the mean-level control
 scripts/table_grid.py           duration x subjects grids
 scripts/table_pretrain.py       pretraining ablation tables
 scripts/alpha_criteria.py, alpha_optimum.py   the exponent without cross-validation
@@ -381,6 +459,6 @@ scripts/reorder_atlas.py        permute parcels between atlas orderings
 configs/                        run configs of the four pretraining runs, subject-set checksums
 figures/                        figure scripts, their data, and the scripts that produce that data
 results/, results939/           committed results, one JSON per cell or run
-release/                        checkpoints and corpus (not tracked; see release/README.md)
+release/                        the two checkpoints (tracked) and the corpus (downloaded, not tracked); see release/README.md
 tests/                          smoke tests and the golden references
 ```

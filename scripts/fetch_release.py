@@ -1,13 +1,13 @@
-"""Fetch the released encoders and, when available, the pretraining corpus.
+"""Fetch the released encoders and the pretraining corpus.
 
     python scripts/fetch_release.py                 # checkpoints (committed in release/checkpoints; Hugging Face if configured)
-    python scripts/fetch_release.py --corpus        # also the 26 GB pretraining corpus, once it is published
+    python scripts/fetch_release.py --corpus        # also the 26 GB pretraining corpus
 
 The two encoders are committed in this repository, so nothing needs to be downloaded to
 run the tables or the checkpoint check. The pretraining corpus is published on Hugging
-Face after the review period; its repository id and the encoders' mirror are read from
-the environment or from a `.env` file at the repository root (FCPOWER_HF_MODELS, a
-comma-separated list of model repositories, and FCPOWER_HF_CORPUS; see .env.example).
+Face; its repository id and the encoders' mirror are read from the environment or from
+a `.env` file at the repository root (FCPOWER_HF_MODELS, a comma-separated list of model
+repositories, and FCPOWER_HF_CORPUS; copy .env.example to .env).
 """
 import argparse
 import os
@@ -52,8 +52,8 @@ def main():
 
     if args.corpus:
         if not corpus:
-            sys.exit("The pretraining corpus is released after the review period; set FCPOWER_HF_CORPUS "
-                     "(see .env.example) once it is published.")
+            sys.exit("FCPOWER_HF_CORPUS is not set: copy .env.example to .env, which holds the id of the "
+                     "published corpus, and run again.")
         _download(corpus, "dataset", CORPUS_DIR)
         print("corpus <-", corpus)
 

@@ -1,10 +1,17 @@
 # Released checkpoints and pretraining corpus
 
-The two encoders are committed in `checkpoints/`. The pretraining corpus (26 GB) is
-published on Hugging Face after the review period; `python scripts/fetch_release.py --corpus`
-downloads it into `corpus/` once its repository id is set (see `.env.example`).
+The two encoders are committed in `checkpoints/` and published on Hugging Face
+([F-BERT-1M](https://huggingface.co/Marraffini-Giovanni/fbert-1m),
+[F-BERT-8M](https://huggingface.co/Marraffini-Giovanni/fbert-8m)). The pretraining corpus (26 GB) is
+published at [Marraffini-Giovanni/fbert-corpus](https://huggingface.co/datasets/Marraffini-Giovanni/fbert-corpus);
+`python scripts/fetch_release.py --corpus` downloads it into `corpus/` (copy `.env.example` to `.env`
+first; it holds the repository ids).
 
-Everything in this directory is large and is not tracked by git.
+The encoders were pretrained on a preliminary subset of
+[Open-fMIND](https://huggingface.co/datasets/cbarbano/open-fmind) (Barbano, Marraffini and
+Wassermann, 2026, [arXiv:2611.21215](https://arxiv.org/abs/2611.21215)), which is now public.
+
+The two checkpoints are tracked by git; the corpus is downloaded and is not.
 `python scripts/check_checkpoints.py` loads every checkpoint below and prints
 its architecture and parameter count.
 
@@ -33,7 +40,8 @@ choice at about 0.03.
 
 Built by `scripts/build_corpus.py` (16 shards, `--n-rois 450 --window 80
 --alpha 0.35`) and `scripts/merge_corpus.py` from 27 835 recordings of 162
-public OpenNeuro datasets (6 633 resting-state, the rest task and movie runs),
+public OpenNeuro datasets (6 643 resting-state, by task names that start with
+`rest` other than `restudy`; the rest task and movie runs),
 parcellated at Schaefer-400 plus Tian-S3 (450 regions).
 
 | file | shape | dtype | content |
